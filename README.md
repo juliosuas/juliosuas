@@ -30,11 +30,11 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <br>
 
 <p>
-  <strong>68</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>17</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>13</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of November 19, 2026</sub>
+  <strong>68</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>17</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>13</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of November 30, 2026</sub>
 </p>
 
 <p>
-  Featured as <em>The Engine Builder</em> in the <a href="https://github.com/soxoj/maigret/discussions/3524">third Maigret Contributor Spotlight</a> (31 August to 28 November 2026) — third spotlight in a row. Thank you, <a href="https://github.com/soxoj">@soxoj</a>.
+  Featured as <em>The Engine Builder</em> in the <a href="https://github.com/soxoj/maigret/discussions/3524">third Maigret Contributor Spotlight</a> (31 August to 28 November 2026), after the podium in the <a href="https://github.com/soxoj/maigret/discussions/2906">Feb–Jul</a> and <a href="https://github.com/soxoj/maigret/discussions/3045">26 July to 30 August</a> editions — three in a row. Thank you, <a href="https://github.com/soxoj">@soxoj</a>.
 </p>
 
 <table>
@@ -156,7 +156,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <summary><strong>68 merged PRs across 18 upstream repositories · full list</strong></summary>
 <br>
 
-As of November 19, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
+As of November 30, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
 
 <table>
   <tr><th align="left">Upstream</th><th align="left">Merged contributions</th></tr>
@@ -279,14 +279,15 @@ As of November 19, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
 <summary><strong>Open PRs</strong></summary>
 <br>
 
-Selected from 22 open upstream PRs as of November 20, 2026.
+Selected from 27 open upstream PRs as of November 30, 2026.
 
 | Project | Proposed change | Status |
 | --- | --- | --- |
-| [PyRIT #4099](https://github.com/microsoft/PyRIT/pull/4099) | Backend for exact dataset example selection in scenario estimates, launch, and resume (part of #2757). | Conflicts with main; maintainer asked to drop the resume stale-check (overlap with #4350) |
+| [PyRIT #4099](https://github.com/microsoft/PyRIT/pull/4099) | Backend for exact dataset example selection in scenario estimates, launch, and resume (part of #2757). | Conflicts resolved; waiting on review |
 | [CycloneDX · cyclonedx-python-lib #1064](https://github.com/CycloneDX/cyclonedx-python-lib/pull/1064) | Add citations to Bom for CycloneDX v1.7. | In review |
 | [OWASP · Agent-Security-Regression-Harness #172](https://github.com/OWASP/Agent-Security-Regression-Harness/pull/172) | Discover nested and `.yml` scenarios in parity tests. | Approved |
 | [Nous Research · Hermes Agent #121776](https://github.com/NousResearch/hermes-agent/pull/121776) | Make browser close-profile wait for exit and clear a stale `SingletonLock`. | Conflicts with main |
+| [CycloneDX · cyclonedx-python #1158](https://github.com/CycloneDX/cyclonedx-python/pull/1158) | Use PEP 503 normalized names in Simple API distribution URLs. | Approved; waiting on CI |
 
 [All open PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Aopen+-user%3Ajuliosuas)
 
