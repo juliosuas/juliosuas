@@ -40,7 +40,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <table>
   <tr>
     <td width="72" align="center"><a href="https://github.com/microsoft/PyRIT"><img src="https://github.com/microsoft.png?size=112" width="56" height="56" loading="lazy" alt="Microsoft logo"></a></td>
-    <td><strong>Microsoft · PyRIT</strong> · 13 merged PRs<br>
+    <td><strong>PyRIT</strong> · 13 merged PRs<br>
       <a href="https://github.com/microsoft/PyRIT/pull/4162"><code>#4162</code></a> · Send workflow moved out of the chat window into a reducer (part of <a href="https://github.com/microsoft/PyRIT/issues/2652">#2652</a>)<br>
       <a href="https://github.com/microsoft/PyRIT/pull/3812"><code>#3812</code></a> · Copy and branch workflows moved out of the chat window into <code>useConversationCopy</code> (part of <a href="https://github.com/microsoft/PyRIT/issues/2652">#2652</a>)<br>
       <a href="https://github.com/microsoft/PyRIT/pull/3850"><code>#3850</code></a> · <code>ConversationRetryReason</code> migrated to <code>StrEnum</code> (P311-17)<br>
