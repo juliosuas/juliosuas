@@ -33,6 +33,10 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   <strong>68</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>17</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>13</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of November 19, 2026</sub>
 </p>
 
+<p>
+  Featured as <em>The Engine Builder</em> in the <a href="https://github.com/soxoj/maigret/discussions/3524">third Maigret Contributor Spotlight</a> (31 August to 28 November 2026) — third spotlight in a row. Thank you, <a href="https://github.com/soxoj">@soxoj</a>.
+</p>
+
 <table>
   <tr>
     <td width="72" align="center"><a href="https://github.com/microsoft/PyRIT"><img src="https://github.com/microsoft.png?size=112" width="56" height="56" loading="lazy" alt="Microsoft logo"></a></td>
