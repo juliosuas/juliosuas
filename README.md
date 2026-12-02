@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://juliosuas.pages.dev"><img alt="Portfolio: juliosuas.pages.dev" src="https://img.shields.io/badge/PORTFOLIO-juliosuas.pages.dev-115e59?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/EXPLORE-PROJECTS-115e59?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="68 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-68_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="70 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-70_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/juliosuas?style=for-the-badge&amp;logo=github&amp;label=FOLLOWERS&amp;labelColor=0b1220&amp;color=115e59"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Repository stars" src="https://img.shields.io/github/stars/juliosuas?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=STARS&amp;labelColor=0b1220&amp;color=115e59"></a>
 </p>
@@ -21,25 +21,30 @@
 
 I build security tooling and contribute upstream to open-source Python and TypeScript projects.
 
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 68 merged PRs, stack"></p>
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 70 merged PRs, stack"></p>
 
 <img src="./assets/win-upstream.svg" width="100%" alt="Selected upstream work window">
+
+<p>
+  <strong>Maigret Contributor Spotlight</strong> — three podiums in a row. Thank you, <a href="https://github.com/soxoj">@soxoj</a>.
+</p>
+<ul>
+  <li><a href="https://github.com/soxoj/maigret/discussions/2906">Feb–Jul 2026</a> — <em>The All-Rounder</em></li>
+  <li><a href="https://github.com/soxoj/maigret/discussions/3045">26 July to 30 August 2026</a> — <em>The All-Rounder</em></li>
+  <li><a href="https://github.com/soxoj/maigret/discussions/3524">31 August to 28 November 2026</a> — <em>The Engine Builder</em>, third in a row, 9 PRs including the shared Mastodon engine</li>
+</ul>
 
 <details open>
 <summary><strong>Selected upstream work</strong></summary>
 <br>
 
 <p>
-  <strong>68</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>17</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>13</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of November 30, 2026</sub>
-</p>
-
-<p>
-  Featured as <em>The Engine Builder</em> in the <a href="https://github.com/soxoj/maigret/discussions/3524">third Maigret Contributor Spotlight</a> (31 August to 28 November 2026), after the podium in the <a href="https://github.com/soxoj/maigret/discussions/2906">Feb–Jul</a> and <a href="https://github.com/soxoj/maigret/discussions/3045">26 July to 30 August</a> editions — three in a row. Thank you, <a href="https://github.com/soxoj">@soxoj</a>.
+  <strong>70</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>13</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 2, 2026</sub>
 </p>
 
 <table>
   <tr>
-    <td width="72" align="center"><a href="https://github.com/microsoft/PyRIT"><img src="https://github.com/microsoft.png?size=112" width="56" height="56" loading="lazy" alt="Microsoft logo"></a></td>
+    <td width="72" align="center"><a href="https://github.com/microsoft/PyRIT"><img src="https://github.com/microsoft.png?size=112" width="56" height="56" loading="lazy" alt="PyRIT"></a></td>
     <td><strong>PyRIT</strong> · 13 merged PRs<br>
       <a href="https://github.com/microsoft/PyRIT/pull/4162"><code>#4162</code></a> · Send workflow moved out of the chat window into a reducer (part of <a href="https://github.com/microsoft/PyRIT/issues/2652">#2652</a>)<br>
       <a href="https://github.com/microsoft/PyRIT/pull/3812"><code>#3812</code></a> · Copy and branch workflows moved out of the chat window into <code>useConversationCopy</code> (part of <a href="https://github.com/microsoft/PyRIT/issues/2652">#2652</a>)<br>
@@ -59,8 +64,8 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=112" width="56" height="56" loading="lazy" alt="Maigret logo"></a></td>
-    <td><strong>Maigret</strong> · 17 merged PRs<br>
-      <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> · <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> · <a href="https://github.com/soxoj/maigret/pull/3100"><code>#3100</code></a> · <a href="https://github.com/soxoj/maigret/pull/3121"><code>#3121</code></a> · <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> · <a href="https://github.com/soxoj/maigret/pull/3024"><code>#3024</code></a> · <a href="https://github.com/soxoj/maigret/pull/2930"><code>#2930</code></a> · Added a shared Mastodon lookup engine, fixed or disabled false-positive site checks (Xing, Pychess, Southklad, and more), added the manifest modern XMind readers need, and improved status-code detection in site submission.<br>
+    <td><strong>Maigret</strong> · 18 merged PRs<br>
+      <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> · <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> · <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> · <a href="https://github.com/soxoj/maigret/pull/3100"><code>#3100</code></a> · <a href="https://github.com/soxoj/maigret/pull/3121"><code>#3121</code></a> · <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> · <a href="https://github.com/soxoj/maigret/pull/3024"><code>#3024</code></a> · <a href="https://github.com/soxoj/maigret/pull/2930"><code>#2930</code></a> · Moved 25 enabled site profile URLs from http to https, added a shared Mastodon lookup engine, fixed or disabled false-positive site checks (Xing, Pychess, Southklad, and more), added the manifest modern XMind readers need, and improved status-code detection in site submission.<br>
       <sub>Python · OSINT · HTTP evidence · report compatibility</sub>
     </td>
   </tr>
@@ -122,7 +127,8 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/CycloneDX/cyclonedx-python"><img src="https://github.com/CycloneDX.png?size=112" width="56" height="56" loading="lazy" alt="CycloneDX logo"></a></td>
-    <td><strong>CycloneDX · cyclonedx-python</strong> · 3 merged PRs<br>
+    <td><strong>CycloneDX · cyclonedx-python</strong> · 4 merged PRs<br>
+      <a href="https://github.com/CycloneDX/cyclonedx-python/pull/1158"><code>#1158</code></a> · Simple API distribution URLs now use PEP 503 normalized names, so Windows snapshot tests match PyPI.<br>
       <a href="https://github.com/CycloneDX/cyclonedx-python/pull/1146"><code>#1146</code></a> · Opt-in <code>--add-python-runtime</code> adds the analyzed Python runtime as a <code>platform</code> component. Released in v9.0.0.<br>
       <a href="https://github.com/CycloneDX/cyclonedx-python/pull/1106"><code>#1106</code></a> · Added option <code>-E</code> so environment SBOMs ignore parent <code>PYTHON*</code> env vars. Released in v7.6.0.<br>
       <a href="https://github.com/CycloneDX/cyclonedx-python/pull/1134"><code>#1134</code></a> · Follow-up to #1106: with <code>-E</code>/<code>-S</code> and no <code>&lt;python&gt;</code>, probe the current interpreter. Co-authored with Elton Chang.<br>
@@ -153,15 +159,15 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <img src="./assets/win-allprs.svg" width="100%" alt="All merged PRs window">
 
 <details>
-<summary><strong>68 merged PRs across 18 upstream repositories · full list</strong></summary>
+<summary><strong>70 merged PRs across 18 upstream repositories · full list</strong></summary>
 <br>
 
-As of November 30, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
+As of December 2, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
 
 <table>
   <tr><th align="left">Upstream</th><th align="left">Merged contributions</th></tr>
   <tr>
-    <td><a href="https://github.com/soxoj/maigret"><strong>soxoj/maigret</strong></a><br><sub>17 merged</sub></td>
+    <td><a href="https://github.com/soxoj/maigret"><strong>soxoj/maigret</strong></a><br><sub>18 merged</sub></td>
     <td><a href="https://github.com/soxoj/maigret/pull/2318"><code>#2318</code></a> feat: add cybersecurity platforms + re-enable Root-Me<br>
       <a href="https://github.com/soxoj/maigret/pull/2442"><code>#2442</code></a> fix(data): update InterPals absence string to match current site response<br>
       <a href="https://github.com/soxoj/maigret/pull/2558"><code>#2558</code></a> test: loosen executor timing upper bounds for slower CI<br>
@@ -178,7 +184,8 @@ As of November 30, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
       <a href="https://github.com/soxoj/maigret/pull/3133"><code>#3133</code></a> Disable Comedy false-positive site<br>
       <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> Disable Southklad false-positive site<br>
       <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> Fix Xing false-positive check<br>
-      <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> Fix officiating false positive after forum migration</td>
+      <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> Fix officiating false positive after forum migration<br>
+      <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> Move 25 enabled sites from http:// to https:// profile URLs</td>
   </tr>
   <tr>
     <td><a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills"><strong>mukul975/Anthropic-Cybersecurity-Skills</strong></a><br><sub>8 merged</sub></td>
@@ -261,8 +268,8 @@ As of November 30, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
     <td><a href="https://github.com/racecraft-lab/Paddock/pull/86"><code>#86</code></a> Enhance Office activity visuals</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/CycloneDX/cyclonedx-python"><strong>CycloneDX/cyclonedx-python</strong></a><br><sub>3 merged</sub></td>
-    <td><a href="https://github.com/CycloneDX/cyclonedx-python/pull/1106"><code>#1106</code></a> feat(environment): add option -E to ignore parent PYTHON* env vars<br><a href="https://github.com/CycloneDX/cyclonedx-python/pull/1134"><code>#1134</code></a> feat(environment)!: with -E/-S and no &lt;python&gt;, probe the current interpreter<br><a href="https://github.com/CycloneDX/cyclonedx-python/pull/1146"><code>#1146</code></a> feat(environment)!: add opt-in <code>--add-python-runtime</code> for a Python runtime component</td>
+    <td><a href="https://github.com/CycloneDX/cyclonedx-python"><strong>CycloneDX/cyclonedx-python</strong></a><br><sub>4 merged</sub></td>
+    <td><a href="https://github.com/CycloneDX/cyclonedx-python/pull/1106"><code>#1106</code></a> feat(environment): add option -E to ignore parent PYTHON* env vars<br><a href="https://github.com/CycloneDX/cyclonedx-python/pull/1134"><code>#1134</code></a> feat(environment)!: with -E/-S and no &lt;python&gt;, probe the current interpreter<br><a href="https://github.com/CycloneDX/cyclonedx-python/pull/1146"><code>#1146</code></a> feat(environment)!: add opt-in <code>--add-python-runtime</code> for a Python runtime component<br><a href="https://github.com/CycloneDX/cyclonedx-python/pull/1158"><code>#1158</code></a> fix: use PEP 503 normalized names in Simple API distribution URLs</td>
   </tr>
   <tr>
     <td><a href="https://github.com/nicolargo/glances"><strong>nicolargo/glances</strong></a><br><sub>1 merged</sub></td>
@@ -279,7 +286,7 @@ As of November 30, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
 <summary><strong>Open PRs</strong></summary>
 <br>
 
-Selected from 27 open upstream PRs as of November 30, 2026.
+Selected from 29 open upstream PRs as of December 2, 2026.
 
 | Project | Proposed change | Status |
 | --- | --- | --- |
@@ -287,7 +294,7 @@ Selected from 27 open upstream PRs as of November 30, 2026.
 | [CycloneDX · cyclonedx-python-lib #1064](https://github.com/CycloneDX/cyclonedx-python-lib/pull/1064) | Add citations to Bom for CycloneDX v1.7. | In review |
 | [OWASP · Agent-Security-Regression-Harness #172](https://github.com/OWASP/Agent-Security-Regression-Harness/pull/172) | Discover nested and `.yml` scenarios in parity tests. | Approved |
 | [Nous Research · Hermes Agent #121776](https://github.com/NousResearch/hermes-agent/pull/121776) | Make browser close-profile wait for exit and clear a stale `SingletonLock`. | Conflicts with main |
-| [CycloneDX · cyclonedx-python #1158](https://github.com/CycloneDX/cyclonedx-python/pull/1158) | Use PEP 503 normalized names in Simple API distribution URLs. | Approved; waiting on CI |
+| [Maigret #3588](https://github.com/soxoj/maigret/pull/3588) | Reject a `--proxy` value with no scheme or host, and redact credentials in the error. | Open |
 
 [All open PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Aopen+-user%3Ajuliosuas)
 
