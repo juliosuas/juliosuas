@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://juliosuas.pages.dev"><img alt="Portfolio: juliosuas.pages.dev" src="https://img.shields.io/badge/PORTFOLIO-juliosuas.pages.dev-115e59?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/EXPLORE-PROJECTS-115e59?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="70 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-70_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="72 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-72_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/juliosuas?style=for-the-badge&amp;logo=github&amp;label=FOLLOWERS&amp;labelColor=0b1220&amp;color=115e59"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Repository stars" src="https://img.shields.io/github/stars/juliosuas?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=STARS&amp;labelColor=0b1220&amp;color=115e59"></a>
 </p>
@@ -21,7 +21,7 @@
 
 I build security tooling and contribute upstream to open-source Python and TypeScript projects.
 
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 70 merged PRs, stack"></p>
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 72 merged PRs, stack"></p>
 
 <img src="./assets/win-upstream.svg" width="100%" alt="Selected upstream work window">
 
@@ -39,7 +39,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <br>
 
 <p>
-  <strong>70</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>13</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 2, 2026</sub>
+  <strong>72</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>19</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>13</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 4, 2026</sub>
 </p>
 
 <table>
@@ -64,8 +64,8 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=112" width="56" height="56" loading="lazy" alt="Maigret logo"></a></td>
-    <td><strong>Maigret</strong> · 18 merged PRs<br>
-      <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> · <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> · <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> · <a href="https://github.com/soxoj/maigret/pull/3100"><code>#3100</code></a> · <a href="https://github.com/soxoj/maigret/pull/3121"><code>#3121</code></a> · <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> · <a href="https://github.com/soxoj/maigret/pull/3024"><code>#3024</code></a> · <a href="https://github.com/soxoj/maigret/pull/2930"><code>#2930</code></a> · Moved 25 enabled site profile URLs from http to https, added a shared Mastodon lookup engine, fixed or disabled false-positive site checks (Xing, Pychess, Southklad, and more), added the manifest modern XMind readers need, and improved status-code detection in site submission.<br>
+    <td><strong>Maigret</strong> · 19 merged PRs<br>
+      <a href="https://github.com/soxoj/maigret/pull/3657"><code>#3657</code></a> · <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> · <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> · <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> · <a href="https://github.com/soxoj/maigret/pull/3100"><code>#3100</code></a> · <a href="https://github.com/soxoj/maigret/pull/3121"><code>#3121</code></a> · <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> · <a href="https://github.com/soxoj/maigret/pull/3024"><code>#3024</code></a> · <a href="https://github.com/soxoj/maigret/pull/2930"><code>#2930</code></a> · Fixed the Esate check and disabled three broken sites, moved 25 enabled site profile URLs from http to https, added a shared Mastodon lookup engine, fixed or disabled false-positive site checks (Xing, Pychess, Southklad, and more), added the manifest modern XMind readers need, and improved status-code detection in site submission.<br>
       <sub>Python · OSINT · HTTP evidence · report compatibility</sub>
     </td>
   </tr>
@@ -159,15 +159,15 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <img src="./assets/win-allprs.svg" width="100%" alt="All merged PRs window">
 
 <details>
-<summary><strong>70 merged PRs across 18 upstream repositories · full list</strong></summary>
+<summary><strong>72 merged PRs across 18 upstream repositories · full list</strong></summary>
 <br>
 
-As of December 2, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
+As of December 4, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
 
 <table>
   <tr><th align="left">Upstream</th><th align="left">Merged contributions</th></tr>
   <tr>
-    <td><a href="https://github.com/soxoj/maigret"><strong>soxoj/maigret</strong></a><br><sub>18 merged</sub></td>
+    <td><a href="https://github.com/soxoj/maigret"><strong>soxoj/maigret</strong></a><br><sub>19 merged</sub></td>
     <td><a href="https://github.com/soxoj/maigret/pull/2318"><code>#2318</code></a> feat: add cybersecurity platforms + re-enable Root-Me<br>
       <a href="https://github.com/soxoj/maigret/pull/2442"><code>#2442</code></a> fix(data): update InterPals absence string to match current site response<br>
       <a href="https://github.com/soxoj/maigret/pull/2558"><code>#2558</code></a> test: loosen executor timing upper bounds for slower CI<br>
@@ -185,7 +185,8 @@ As of December 2, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajul
       <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> Disable Southklad false-positive site<br>
       <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> Fix Xing false-positive check<br>
       <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> Fix officiating false positive after forum migration<br>
-      <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> Move 25 enabled sites from http:// to https:// profile URLs</td>
+      <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> Move 25 enabled sites from http:// to https:// profile URLs<br>
+      <a href="https://github.com/soxoj/maigret/pull/3657"><code>#3657</code></a> Fix Esate check and disable three broken sites</td>
   </tr>
   <tr>
     <td><a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills"><strong>mukul975/Anthropic-Cybersecurity-Skills</strong></a><br><sub>8 merged</sub></td>
@@ -228,9 +229,10 @@ As of December 2, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajul
       <a href="https://github.com/getsentry/sentry-python/pull/6602"><code>#6602</code></a> docs: fix typos</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/locustio/locust"><strong>locustio/locust</strong></a><br><sub>2 merged</sub></td>
+    <td><a href="https://github.com/locustio/locust"><strong>locustio/locust</strong></a><br><sub>3 merged</sub></td>
     <td><a href="https://github.com/locustio/locust/pull/3384"><code>#3384</code></a> fix: use total_rps instead of current_rps in HTML report and navbar stats<br>
-      <a href="https://github.com/locustio/locust/pull/3426"><code>#3426</code></a> docs: fix typos</td>
+      <a href="https://github.com/locustio/locust/pull/3426"><code>#3426</code></a> docs: fix typos<br>
+      <a href="https://github.com/locustio/locust/pull/3620"><code>#3620</code></a> fix(fasthttp): reject requests-only kwargs instead of sending them as params</td>
   </tr>
   <tr>
     <td><a href="https://github.com/aquasecurity/trivy"><strong>aquasecurity/trivy</strong></a><br><sub>2 merged</sub></td>
@@ -286,7 +288,7 @@ As of December 2, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajul
 <summary><strong>Open PRs</strong></summary>
 <br>
 
-Selected from 29 open upstream PRs as of December 2, 2026.
+Selected from 30 open upstream PRs as of December 4, 2026.
 
 | Project | Proposed change | Status |
 | --- | --- | --- |
