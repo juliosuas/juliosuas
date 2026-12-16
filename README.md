@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://juliosuas.pages.dev"><img alt="Portfolio: juliosuas.pages.dev" src="https://img.shields.io/badge/PORTFOLIO-juliosuas.pages.dev-115e59?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/EXPLORE-PROJECTS-115e59?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="77 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-77_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="78 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-78_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/juliosuas?style=for-the-badge&amp;logo=github&amp;label=FOLLOWERS&amp;labelColor=0b1220&amp;color=115e59"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Repository stars" src="https://img.shields.io/github/stars/juliosuas?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=STARS&amp;labelColor=0b1220&amp;color=115e59"></a>
 </p>
@@ -21,7 +21,7 @@
 
 I build security tooling and contribute upstream to open-source Python and TypeScript projects.
 
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 77 merged PRs, stack"></p>
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 78 merged PRs, stack"></p>
 
 <img src="./assets/win-upstream.svg" width="100%" alt="Selected upstream work window">
 
@@ -39,7 +39,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <br>
 
 <p>
-  <strong>77</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>22</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>15</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 12, 2026</sub>
+  <strong>78</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>22</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>15</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 12, 2026</sub>
 </p>
 
 <table>
@@ -108,7 +108,8 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/OWASP/Agent-Security-Regression-Harness"><img src="https://github.com/OWASP.png?size=112" width="56" height="56" loading="lazy" alt="OWASP logo"></a></td>
-    <td><strong>OWASP · Agent Security Regression Harness</strong> · 1 merged PR<br>
+    <td><strong>OWASP · Agent Security Regression Harness</strong> · 2 merged PRs<br>
+      <a href="https://github.com/OWASP/Agent-Security-Regression-Harness/pull/172"><code>#172</code></a> · Bundled-scenario parity tests now use the CLI's own discovery, so nested paths and <code>.yml</code> files are checked too (fixes <a href="https://github.com/OWASP/Agent-Security-Regression-Harness/issues/169">#169</a>).<br>
       <a href="https://github.com/OWASP/Agent-Security-Regression-Harness/pull/149"><code>#149</code></a> · Added custom headers for authenticated HTTP tests. Headers stay out of scenario payloads, traces, and result JSON.<br>
       <sub>Python · agent security · authenticated testing</sub>
     </td>
@@ -161,7 +162,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <img src="./assets/win-allprs.svg" width="100%" alt="All merged PRs window">
 
 <details>
-<summary><strong>77 merged PRs across 18 upstream repositories · full list</strong></summary>
+<summary><strong>78 merged PRs across 18 upstream repositories · full list</strong></summary>
 <br>
 
 As of December 12, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
@@ -259,8 +260,9 @@ As of December 12, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
     <td><a href="https://github.com/TexasInstruments/processor-sdk-doc/pull/720"><code>#720</code></a> style: normalize Android RST indentation</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/OWASP/Agent-Security-Regression-Harness"><strong>OWASP/Agent-Security-Regression-Harness</strong></a><br><sub>1 merged</sub></td>
-    <td><a href="https://github.com/OWASP/Agent-Security-Regression-Harness/pull/149"><code>#149</code></a> feat: support live HTTP target headers</td>
+    <td><a href="https://github.com/OWASP/Agent-Security-Regression-Harness"><strong>OWASP/Agent-Security-Regression-Harness</strong></a><br><sub>2 merged</sub></td>
+    <td><a href="https://github.com/OWASP/Agent-Security-Regression-Harness/pull/149"><code>#149</code></a> feat: support live HTTP target headers<br>
+      <a href="https://github.com/OWASP/Agent-Security-Regression-Harness/pull/172"><code>#172</code></a> test: discover nested and yml scenarios in parity tests</td>
   </tr>
   <tr>
     <td><a href="https://github.com/palantir/blueprint"><strong>palantir/blueprint</strong></a><br><sub>1 merged</sub></td>
