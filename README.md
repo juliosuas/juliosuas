@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://juliosuas.pages.dev"><img alt="Portfolio: juliosuas.pages.dev" src="https://img.shields.io/badge/PORTFOLIO-juliosuas.pages.dev-115e59?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/EXPLORE-PROJECTS-115e59?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="78 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-78_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="79 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-79_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/juliosuas?style=for-the-badge&amp;logo=github&amp;label=FOLLOWERS&amp;labelColor=0b1220&amp;color=115e59"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Repository stars" src="https://img.shields.io/github/stars/juliosuas?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=STARS&amp;labelColor=0b1220&amp;color=115e59"></a>
 </p>
@@ -21,7 +21,7 @@
 
 I build security tooling and contribute upstream to open-source Python and TypeScript projects.
 
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 78 merged PRs, stack"></p>
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 79 merged PRs, stack"></p>
 
 <img src="./assets/win-upstream.svg" width="100%" alt="Selected upstream work window">
 
@@ -39,7 +39,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <br>
 
 <p>
-  <strong>78</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>22</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>15</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 12, 2026</sub>
+  <strong>79</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>19</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>22</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>15</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 16, 2026</sub>
 </p>
 
 <table>
@@ -138,6 +138,13 @@ I build security tooling and contribute upstream to open-source Python and TypeS
       <sub>Python · SBOM tooling · supply-chain security</sub>
     </td>
   </tr>
+  <tr>
+    <td width="72" align="center"><a href="https://github.com/basicmachines-co/basic-memory"><img src="https://github.com/basicmachines-co.png?size=112" width="56" height="56" loading="lazy" alt="Basic Memory logo"></a></td>
+    <td><strong>Basic Machines · basic-memory</strong> · 1 merged PR<br>
+      <a href="https://github.com/basicmachines-co/basic-memory/pull/2378"><code>#2378</code></a> · <code>bm_recent</code> leaves generated wiki <code>index.md</code> and <code>log.md</code> out by default, so recent activity shows the notes a person actually touched (fixes <a href="https://github.com/basicmachines-co/basic-memory/issues/2146">#2146</a>). Cherry-picked from <a href="https://github.com/basicmachines-co/basic-memory/pull/2377">#2377</a> with my authorship.<br>
+      <sub>Python · MCP · local-first knowledge base</sub>
+    </td>
+  </tr>
 </table>
 
 <p><strong>Currently focused on:</strong> OSINT tooling · AI/agent security · Python security infrastructure (privacy controls, traffic inspection, SBOM tooling)</p>
@@ -162,10 +169,10 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <img src="./assets/win-allprs.svg" width="100%" alt="All merged PRs window">
 
 <details>
-<summary><strong>78 merged PRs across 18 upstream repositories · full list</strong></summary>
+<summary><strong>79 merged PRs across 19 upstream repositories · full list</strong></summary>
 <br>
 
-As of December 12, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
+As of December 16, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
 
 <table>
   <tr><th align="left">Upstream</th><th align="left">Merged contributions</th></tr>
@@ -283,6 +290,10 @@ As of December 12, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
   <tr>
     <td><a href="https://github.com/nicolargo/glances"><strong>nicolargo/glances</strong></a><br><sub>1 merged</sub></td>
     <td><a href="https://github.com/nicolargo/glances/pull/3505"><code>#3505</code></a> fix: clamp memory used/percent to non-negative values for LXC containers</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/basicmachines-co/basic-memory"><strong>basicmachines-co/basic-memory</strong></a><br><sub>1 merged</sub></td>
+    <td><a href="https://github.com/basicmachines-co/basic-memory/pull/2378"><code>#2378</code></a> feat(mcp): omit generated wiki pages from bm_recent by default (cherry-picked from #2377, fixes #2146)</td>
   </tr>
 </table>
 </details>
