@@ -312,7 +312,7 @@ As of December 19, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
 <summary><strong>Open PRs</strong></summary>
 <br>
 
-Selected from 19 open upstream PRs as of December 19, 2026.
+Selected from 21 open upstream PRs as of December 19, 2026.
 
 | Project | Proposed change | Status |
 | --- | --- | --- |
@@ -320,6 +320,8 @@ Selected from 19 open upstream PRs as of December 19, 2026.
 | [Nous Research · Hermes Agent #166962](https://github.com/NousResearch/hermes-agent/pull/166962) | Make browser close-profile find the `SingletonLock` owner and report a browser that survives closing. | Open |
 | [Maigret #3588](https://github.com/soxoj/maigret/pull/3588) | Reject a `--proxy` value with no scheme or host, and redact credentials in the error. | Open |
 | [Maigret #3573](https://github.com/soxoj/maigret/pull/3573) | Finish the `--submit` mode enhancements (#2668), on top of #3066. | Open |
+| [Maigret #3817](https://github.com/soxoj/maigret/pull/3817) | Medikforum: check the profile page instead of the retired forum search. | Open |
+| [Maigret #3818](https://github.com/soxoj/maigret/pull/3818) | Pogovorim: check the profile page instead of the retired forum search. | Open |
 | [Microsoft · PyRIT #5328](https://github.com/microsoft/PyRIT/pull/5328) | Request-local grammar for `OpenAIResponseTarget` (#949 part 1). | Open |
 | [codehubbers · mesh #24](https://github.com/codehubbers/mesh/pull/24) | Z3 model of the cookie gate, byte budget, and allocation bound. | Changes requested |
 
