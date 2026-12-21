@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="540" viewBox="0 0 440 540" role="img" aria-labelledby="t d">
+<title id="t">Maigret Contributor Spotlight podium, 31 August to 28 November 2026</title>
+<desc id="d">1 @hakarrr, 27 merged PRs. 2 @7677865466, 8 merged PRs. 3 @juliosuas, 9 merged PRs, third spotlight podium in a row.</desc>
+<rect x="1" y="1" width="438" height="538" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<text x="24" y="40" font-size="12" font-weight="600" letter-spacing="2" fill="#115e59">SOXOJ / MAIGRET</text>
+<text x="24" y="72" font-size="23" font-weight="700" fill="#1f2328">Contributor Spotlight</text>
+<text x="24" y="100" font-size="23" font-weight="700" fill="#1f2328">Podium</text>
+<text x="24" y="126" font-size="13" fill="#59636e">31 Aug to 28 Nov 2026 · 27 contributors · 97 merged PRs</text>
+<line x1="24" y1="144" x2="416" y2="144" stroke="#d0d7de"/>
+<rect x="24" y="164" width="392" height="72" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="52" y="211" font-size="32" font-weight="700" text-anchor="middle" fill="#b8860b">1</text>
+<text x="84" y="195" font-size="19" font-weight="700" fill="#1f2328">@hakarrr</text>
+<text x="84" y="218" font-size="13" font-style="italic" fill="#59636e">The Safety Net</text>
+<text x="400" y="195" font-size="13" text-anchor="end" fill="#59636e">27 merged PRs</text>
+<rect x="24" y="248" width="392" height="72" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="52" y="295" font-size="32" font-weight="700" text-anchor="middle" fill="#6e7781">2</text>
+<text x="84" y="279" font-size="19" font-weight="700" fill="#1f2328">@7677865466</text>
+<text x="84" y="302" font-size="13" font-style="italic" fill="#59636e">The Cartographer</text>
+<text x="400" y="279" font-size="13" text-anchor="end" fill="#59636e">8 merged PRs</text>
+<rect x="24" y="332" width="392" height="72" rx="8" fill="#fbeee4" stroke="#a15c2f" stroke-width="2.5"/>
+<text x="52" y="379" font-size="32" font-weight="700" text-anchor="middle" fill="#a15c2f">3</text>
+<text x="84" y="363" font-size="19" font-weight="700" fill="#1f2328">@juliosuas</text>
+<text x="84" y="386" font-size="13" font-style="italic" fill="#59636e">The Engine Builder</text>
+<text x="400" y="363" font-size="13" text-anchor="end" fill="#59636e">9 merged PRs</text>
+<rect x="356" y="372" width="44" height="19" rx="9.5" fill="#115e59"/>
+<text x="378" y="386" font-size="11" font-weight="700" letter-spacing="1.2" text-anchor="middle" fill="#ffffff">YOU</text>
+<line x1="24" y1="418" x2="416" y2="418" stroke="#d0d7de"/>
+<text x="24" y="446" font-size="14" font-weight="600" fill="#1f2328">Three podiums in a row</text>
+<circle cx="32" cy="467" r="4" fill="#a15c2f"/>
+<text x="46" y="472" font-size="13" fill="#59636e">Feb to Jul 2026</text>
+<text x="416" y="472" font-size="13" font-weight="700" text-anchor="end" fill="#a15c2f">#3</text>
+<circle cx="32" cy="491" r="4" fill="#a15c2f"/>
+<text x="46" y="496" font-size="13" fill="#59636e">26 Jul to 30 Aug 2026</text>
+<text x="416" y="496" font-size="13" font-weight="700" text-anchor="end" fill="#a15c2f">#3</text>
+<circle cx="32" cy="515" r="4" fill="#a15c2f"/>
+<text x="46" y="520" font-size="13" fill="#59636e">31 Aug to 28 Nov 2026</text>
+<text x="416" y="520" font-size="13" font-weight="700" text-anchor="end" fill="#a15c2f">#3</text>
+</g></svg>
