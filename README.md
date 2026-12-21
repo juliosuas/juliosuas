@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://juliosuas.pages.dev"><img alt="Portfolio: juliosuas.pages.dev" src="https://img.shields.io/badge/PORTFOLIO-juliosuas.pages.dev-115e59?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/EXPLORE-PROJECTS-115e59?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="88 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-88_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="89 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-89_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/juliosuas?style=for-the-badge&amp;logo=github&amp;label=FOLLOWERS&amp;labelColor=0b1220&amp;color=115e59"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Repository stars" src="https://img.shields.io/github/stars/juliosuas?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=STARS&amp;labelColor=0b1220&amp;color=115e59"></a>
 </p>
@@ -21,14 +21,14 @@
 
 I build security tooling and contribute upstream to open-source Python and TypeScript projects.
 
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 88 merged PRs, stack"></p>
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 89 merged PRs, stack"></p>
 
 <img src="./assets/win-upstream.svg" width="100%" alt="Upstream work window">
 
 ### Hall of Fame
 
 <p>
-  <strong>88</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>18</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>31</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>16</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 21, 2026</sub>
+  <strong>89</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>19</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>31</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>16</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 21, 2026</sub>
 </p>
 
 <table>
@@ -37,73 +37,81 @@ I build security tooling and contribute upstream to open-source Python and TypeS
     <td width="44" align="center"><a href="https://github.com/soxoj"><img src="https://github.com/soxoj.png?size=96" width="32" height="32" loading="lazy" alt="Maigret logo"></a></td>
     <td><a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a><br><sub>soxoj/maigret</sub></td>
     <td align="right"><strong>31</strong></td>
-    <td width="44" align="center"><a href="https://github.com/getsentry"><img src="https://github.com/getsentry.png?size=96" width="32" height="32" loading="lazy" alt="Sentry · sentry-python logo"></a></td>
-    <td><a href="https://github.com/getsentry/sentry-python"><strong>Sentry · sentry-python</strong></a><br><sub>getsentry/sentry-python</sub></td>
+    <td width="44" align="center"><a href="https://github.com/OWASP"><img src="https://github.com/OWASP.png?size=96" width="32" height="32" loading="lazy" alt="OWASP · Agent Security Regression Harness logo"></a></td>
+    <td><a href="https://github.com/OWASP/Agent-Security-Regression-Harness"><strong>OWASP · Agent Security Regression Harness</strong></a><br><sub>OWASP/Agent-Security-Regression-Harness</sub></td>
     <td align="right"><strong>2</strong></td>
   </tr>
   <tr>
     <td width="44" align="center"><a href="https://github.com/microsoft"><img src="https://github.com/microsoft.png?size=96" width="32" height="32" loading="lazy" alt="Microsoft · PyRIT logo"></a></td>
     <td><a href="https://github.com/microsoft/PyRIT"><strong>Microsoft · PyRIT</strong></a><br><sub>microsoft/PyRIT</sub></td>
     <td align="right"><strong>16</strong></td>
-    <td width="44" align="center"><a href="https://github.com/OWASP"><img src="https://github.com/OWASP.png?size=96" width="32" height="32" loading="lazy" alt="OWASP · Agent Security Regression Harness logo"></a></td>
-    <td><a href="https://github.com/OWASP/Agent-Security-Regression-Harness"><strong>OWASP · Agent Security Regression Harness</strong></a><br><sub>OWASP/Agent-Security-Regression-Harness</sub></td>
+    <td width="44" align="center"><a href="https://github.com/TexasInstruments"><img src="https://github.com/TexasInstruments.png?size=96" width="32" height="32" loading="lazy" alt="Texas Instruments · open-pru logo"></a></td>
+    <td><a href="https://github.com/TexasInstruments/open-pru"><strong>Texas Instruments · open-pru</strong></a><br><sub>TexasInstruments/open-pru</sub></td>
     <td align="right"><strong>2</strong></td>
   </tr>
   <tr>
     <td width="44" align="center"><a href="https://github.com/mukul975"><img src="https://github.com/mukul975.png?size=96" width="32" height="32" loading="lazy" alt="Anthropic Cybersecurity Skills logo"></a></td>
     <td><a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills"><strong>Anthropic Cybersecurity Skills</strong></a><br><sub>mukul975/Anthropic-Cybersecurity-Skills</sub></td>
     <td align="right"><strong>8</strong></td>
-    <td width="44" align="center"><a href="https://github.com/TexasInstruments"><img src="https://github.com/TexasInstruments.png?size=96" width="32" height="32" loading="lazy" alt="Texas Instruments · open-pru logo"></a></td>
-    <td><a href="https://github.com/TexasInstruments/open-pru"><strong>Texas Instruments · open-pru</strong></a><br><sub>TexasInstruments/open-pru</sub></td>
+    <td width="44" align="center"><a href="https://github.com/zeek"><img src="https://github.com/zeek.png?size=96" width="32" height="32" loading="lazy" alt="Zeek · package-manager logo"></a></td>
+    <td><a href="https://github.com/zeek/package-manager"><strong>Zeek · package-manager</strong></a><br><sub>zeek/package-manager</sub></td>
     <td align="right"><strong>2</strong></td>
   </tr>
   <tr>
     <td width="44" align="center"><a href="https://github.com/CycloneDX"><img src="https://github.com/CycloneDX.png?size=96" width="32" height="32" loading="lazy" alt="CycloneDX · cyclonedx-python logo"></a></td>
     <td><a href="https://github.com/CycloneDX/cyclonedx-python"><strong>CycloneDX · cyclonedx-python</strong></a><br><sub>CycloneDX/cyclonedx-python</sub></td>
     <td align="right"><strong>4</strong></td>
-    <td width="44" align="center"><a href="https://github.com/zeek"><img src="https://github.com/zeek.png?size=96" width="32" height="32" loading="lazy" alt="Zeek · package-manager logo"></a></td>
-    <td><a href="https://github.com/zeek/package-manager"><strong>Zeek · package-manager</strong></a><br><sub>zeek/package-manager</sub></td>
-    <td align="right"><strong>2</strong></td>
-  </tr>
-  <tr>
-    <td width="44" align="center"><a href="https://github.com/kellyjonbrazil"><img src="https://github.com/kellyjonbrazil.png?size=96" width="32" height="32" loading="lazy" alt="jc logo"></a></td>
-    <td><a href="https://github.com/kellyjonbrazil/jc"><strong>jc</strong></a><br><sub>kellyjonbrazil/jc</sub></td>
-    <td align="right"><strong>4</strong></td>
     <td width="44" align="center"><a href="https://github.com/google-labs-code"><img src="https://github.com/google-labs-code.png?size=96" width="32" height="32" loading="lazy" alt="Google Labs · design.md logo"></a></td>
     <td><a href="https://github.com/google-labs-code/design.md"><strong>Google Labs · design.md</strong></a><br><sub>google-labs-code/design.md</sub></td>
     <td align="right"><strong>1</strong></td>
   </tr>
   <tr>
-    <td width="44" align="center"><a href="https://github.com/mitmproxy"><img src="https://github.com/mitmproxy.png?size=96" width="32" height="32" loading="lazy" alt="mitmproxy logo"></a></td>
-    <td><a href="https://github.com/mitmproxy/mitmproxy"><strong>mitmproxy</strong></a><br><sub>mitmproxy/mitmproxy</sub></td>
+    <td width="44" align="center"><a href="https://github.com/kellyjonbrazil"><img src="https://github.com/kellyjonbrazil.png?size=96" width="32" height="32" loading="lazy" alt="jc logo"></a></td>
+    <td><a href="https://github.com/kellyjonbrazil/jc"><strong>jc</strong></a><br><sub>kellyjonbrazil/jc</sub></td>
     <td align="right"><strong>4</strong></td>
     <td width="44" align="center"><a href="https://github.com/nicolargo"><img src="https://github.com/nicolargo.png?size=96" width="32" height="32" loading="lazy" alt="glances logo"></a></td>
     <td><a href="https://github.com/nicolargo/glances"><strong>glances</strong></a><br><sub>nicolargo/glances</sub></td>
     <td align="right"><strong>1</strong></td>
   </tr>
   <tr>
-    <td width="44" align="center"><a href="https://github.com/getsentry"><img src="https://github.com/getsentry.png?size=96" width="32" height="32" loading="lazy" alt="Sentry · responses logo"></a></td>
-    <td><a href="https://github.com/getsentry/responses"><strong>Sentry · responses</strong></a><br><sub>getsentry/responses</sub></td>
-    <td align="right"><strong>3</strong></td>
+    <td width="44" align="center"><a href="https://github.com/mitmproxy"><img src="https://github.com/mitmproxy.png?size=96" width="32" height="32" loading="lazy" alt="mitmproxy logo"></a></td>
+    <td><a href="https://github.com/mitmproxy/mitmproxy"><strong>mitmproxy</strong></a><br><sub>mitmproxy/mitmproxy</sub></td>
+    <td align="right"><strong>4</strong></td>
     <td width="44" align="center"><a href="https://github.com/palantir"><img src="https://github.com/palantir.png?size=96" width="32" height="32" loading="lazy" alt="Palantir · Blueprint logo"></a></td>
     <td><a href="https://github.com/palantir/blueprint"><strong>Palantir · Blueprint</strong></a><br><sub>palantir/blueprint</sub></td>
     <td align="right"><strong>1</strong></td>
   </tr>
   <tr>
-    <td width="44" align="center"><a href="https://github.com/locustio"><img src="https://github.com/locustio.png?size=96" width="32" height="32" loading="lazy" alt="Locust logo"></a></td>
-    <td><a href="https://github.com/locustio/locust"><strong>Locust</strong></a><br><sub>locustio/locust</sub></td>
+    <td width="44" align="center"><a href="https://github.com/getsentry"><img src="https://github.com/getsentry.png?size=96" width="32" height="32" loading="lazy" alt="Sentry · responses logo"></a></td>
+    <td><a href="https://github.com/getsentry/responses"><strong>Sentry · responses</strong></a><br><sub>getsentry/responses</sub></td>
     <td align="right"><strong>3</strong></td>
     <td width="44" align="center"><a href="https://github.com/racecraft-lab"><img src="https://github.com/racecraft-lab.png?size=96" width="32" height="32" loading="lazy" alt="racecraft-lab · paddock-prototype logo"></a></td>
     <td><a href="https://github.com/racecraft-lab/paddock-prototype"><strong>racecraft-lab · paddock-prototype</strong></a><br><sub>racecraft-lab/paddock-prototype</sub></td>
     <td align="right"><strong>1</strong></td>
   </tr>
   <tr>
-    <td width="44" align="center"><a href="https://github.com/aquasecurity"><img src="https://github.com/aquasecurity.png?size=96" width="32" height="32" loading="lazy" alt="Aqua Security · Trivy logo"></a></td>
-    <td><a href="https://github.com/aquasecurity/trivy"><strong>Aqua Security · Trivy</strong></a><br><sub>aquasecurity/trivy</sub></td>
-    <td align="right"><strong>2</strong></td>
+    <td width="44" align="center"><a href="https://github.com/locustio"><img src="https://github.com/locustio.png?size=96" width="32" height="32" loading="lazy" alt="Locust logo"></a></td>
+    <td><a href="https://github.com/locustio/locust"><strong>Locust</strong></a><br><sub>locustio/locust</sub></td>
+    <td align="right"><strong>3</strong></td>
     <td width="44" align="center"><a href="https://github.com/TexasInstruments"><img src="https://github.com/TexasInstruments.png?size=96" width="32" height="32" loading="lazy" alt="Texas Instruments · processor-sdk-doc logo"></a></td>
     <td><a href="https://github.com/TexasInstruments/processor-sdk-doc"><strong>Texas Instruments · processor-sdk-doc</strong></a><br><sub>TexasInstruments/processor-sdk-doc</sub></td>
     <td align="right"><strong>1</strong></td>
+  </tr>
+  <tr>
+    <td width="44" align="center"><a href="https://github.com/aquasecurity"><img src="https://github.com/aquasecurity.png?size=96" width="32" height="32" loading="lazy" alt="Aqua Security · Trivy logo"></a></td>
+    <td><a href="https://github.com/aquasecurity/trivy"><strong>Aqua Security · Trivy</strong></a><br><sub>aquasecurity/trivy</sub></td>
+    <td align="right"><strong>2</strong></td>
+    <td width="44" align="center"><a href="https://github.com/basicmachines-co"><img src="https://github.com/basicmachines-co.png?size=96" width="32" height="32" loading="lazy" alt="Basic Machines · basic-memory logo"></a></td>
+    <td><a href="https://github.com/basicmachines-co/basic-memory"><strong>Basic Machines · basic-memory</strong></a><br><sub>basicmachines-co/basic-memory</sub></td>
+    <td align="right"><strong>1</strong></td>
+  </tr>
+  <tr>
+    <td width="44" align="center"><a href="https://github.com/getsentry"><img src="https://github.com/getsentry.png?size=96" width="32" height="32" loading="lazy" alt="Sentry · sentry-python logo"></a></td>
+    <td><a href="https://github.com/getsentry/sentry-python"><strong>Sentry · sentry-python</strong></a><br><sub>getsentry/sentry-python</sub></td>
+    <td align="right"><strong>2</strong></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
@@ -263,7 +271,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <img src="./assets/win-allprs.svg" width="100%" alt="All merged PRs window">
 
 <details>
-<summary><strong>88 merged PRs across 18 upstream repositories · full list</strong></summary>
+<summary><strong>89 merged PRs across 19 upstream repositories · full list</strong></summary>
 <br>
 
 As of December 21, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>

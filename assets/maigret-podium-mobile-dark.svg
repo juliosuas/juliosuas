@@ -23,8 +23,8 @@
 <text x="84" y="363" font-size="19" font-weight="700" fill="#e6edf3">@juliosuas</text>
 <text x="84" y="386" font-size="13" font-style="italic" fill="#9198a1">The Engine Builder</text>
 <text x="400" y="363" font-size="13" text-anchor="end" fill="#9198a1">9 merged PRs</text>
-<rect x="356" y="372" width="44" height="19" rx="9.5" fill="#2dd4bf"/>
-<text x="378" y="386" font-size="11" font-weight="700" letter-spacing="1.2" text-anchor="middle" fill="#0d1117">YOU</text>
+<rect x="346" y="372" width="54" height="19" rx="9.5" fill="#2dd4bf"/>
+<text x="373" y="386" font-size="11" font-weight="700" letter-spacing="1.2" text-anchor="middle" fill="#0d1117">JULIO</text>
 <line x1="24" y1="418" x2="416" y2="418" stroke="#30363d"/>
 <text x="24" y="446" font-size="14" font-weight="600" fill="#e6edf3">Three podiums in a row</text>
 <circle cx="32" cy="467" r="4" fill="#d08b5b"/>
