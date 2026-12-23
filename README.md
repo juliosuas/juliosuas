@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://juliosuas.pages.dev"><img alt="Portfolio: juliosuas.pages.dev" src="https://img.shields.io/badge/PORTFOLIO-juliosuas.pages.dev-115e59?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/EXPLORE-PROJECTS-115e59?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="89 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-89_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="90 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-90_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/juliosuas?style=for-the-badge&amp;logo=github&amp;label=FOLLOWERS&amp;labelColor=0b1220&amp;color=115e59"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Repository stars" src="https://img.shields.io/github/stars/juliosuas?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=STARS&amp;labelColor=0b1220&amp;color=115e59"></a>
 </p>
@@ -21,14 +21,14 @@
 
 I build security tooling and contribute upstream to open-source Python and TypeScript projects.
 
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 89 merged PRs, stack"></p>
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 90 merged PRs, stack"></p>
 
 <img src="./assets/win-upstream.svg" width="100%" alt="Upstream work window">
 
 ### Hall of Fame
 
 <p>
-  <strong>89</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>19</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>31</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>16</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 21, 2026</sub>
+  <strong>90</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>20</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>31</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>16</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 23, 2026</sub>
 </p>
 
 <table>
@@ -109,9 +109,9 @@ I build security tooling and contribute upstream to open-source Python and TypeS
     <td width="44" align="center"><a href="https://github.com/getsentry"><img src="https://github.com/getsentry.png?size=96" width="32" height="32" loading="lazy" alt="Sentry · sentry-python logo"></a></td>
     <td><a href="https://github.com/getsentry/sentry-python"><strong>Sentry · sentry-python</strong></a><br><sub>getsentry/sentry-python</sub></td>
     <td align="right"><strong>2</strong></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td width="44" align="center"><a href="https://github.com/mvt-project"><img src="https://github.com/mvt-project.png?size=96" width="32" height="32" loading="lazy" alt="MVT · mvt logo"></a></td>
+    <td><a href="https://github.com/mvt-project/mvt"><strong>MVT · mvt</strong></a><br><sub>mvt-project/mvt</sub></td>
+    <td align="right"><strong>1</strong></td>
   </tr>
 </table>
 
@@ -134,7 +134,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   <a href="https://gitranks.com/profile/juliosuas"><img src="https://gitranks.com/api/badge/v2/juliosuas?ranking=c&amp;type=tier&amp;label=GitRanks%20Contributor&amp;labelBgColor=%230b1220&amp;valueBgColor=%23115e59" height="24" alt="GitRanks Contributor tier: Elite 5"></a>
   <a href="https://gitranks.com/profile/juliosuas"><img src="https://gitranks.com/api/badge/v2/juliosuas?ranking=c&amp;context=country&amp;label=Mexico&amp;labelBgColor=%230b1220&amp;valueBgColor=%23115e59" height="24" alt="GitRanks Contributor Rank in Mexico: #94"></a>
   <a href="https://gitranks.com/profile/juliosuas"><img src="https://gitranks.com/api/badge/v2/juliosuas?ranking=c&amp;type=percentile&amp;label=Top&amp;labelBgColor=%230b1220&amp;valueBgColor=%23115e59" height="24" alt="GitRanks Contributor percentile"></a>
-  <br><sub><a href="https://gitranks.com/profile/juliosuas">GitRanks profile →</a> · 305.1K stars across 18 contributed repositories · updated December 20, 2026</sub>
+  <br><sub><a href="https://gitranks.com/profile/juliosuas">GitRanks profile →</a> · 322.1K stars across 19 contributed repositories · updated December 23, 2026</sub>
 </p>
 
 <details>
@@ -271,10 +271,10 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <img src="./assets/win-allprs.svg" width="100%" alt="All merged PRs window">
 
 <details>
-<summary><strong>89 merged PRs across 19 upstream repositories · full list</strong></summary>
+<summary><strong>90 merged PRs across 20 upstream repositories · full list</strong></summary>
 <br>
 
-As of December 21, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
+As of December 23, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
 
 <table>
   <tr><th align="left">Upstream</th><th align="left">Merged contributions</th></tr>
@@ -406,6 +406,10 @@ As of December 21, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
     <td><a href="https://github.com/basicmachines-co/basic-memory"><strong>basicmachines-co/basic-memory</strong></a><br><sub>1 merged</sub></td>
     <td><a href="https://github.com/basicmachines-co/basic-memory/pull/2378"><code>#2378</code></a> feat(mcp): omit generated wiki pages from bm_recent by default (cherry-picked from #2377, fixes #2146)</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/mvt-project/mvt"><strong>mvt-project/mvt</strong></a><br><sub>1 merged</sub></td>
+    <td><a href="https://github.com/mvt-project/mvt/pull/1014"><code>#1014</code></a> android: verify hashes.csv in check-androidqf before running modules</td>
+  </tr>
 </table>
 </details>
 
@@ -417,7 +421,7 @@ As of December 21, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
 <summary><strong>Open PRs</strong></summary>
 <br>
 
-Selected from 17 open upstream PRs as of December 21, 2026.
+Selected from 24 open upstream PRs as of December 23, 2026.
 
 | Project | Proposed change | Status |
 | --- | --- | --- |
@@ -426,6 +430,9 @@ Selected from 17 open upstream PRs as of December 21, 2026.
 | [Maigret #3588](https://github.com/soxoj/maigret/pull/3588) | Reject a `--proxy` value with no scheme or host, and redact credentials in the error. | Open |
 | [Maigret #3573](https://github.com/soxoj/maigret/pull/3573) | Finish the `--submit` mode enhancements (#2668), on top of #3066. | Open |
 | [codehubbers · mesh #24](https://github.com/codehubbers/mesh/pull/24) | Z3 model of the cookie gate, byte budget, and allocation bound. | Changes requested |
+| [Microsoft · PyRIT #5266](https://github.com/microsoft/PyRIT/pull/5266) | Rerun a saved scan with its exact seed groups from the GUI (#2757 part 2). | Approved |
+| [Neovim #43425](https://github.com/neovim/neovim/pull/43425) | Keep the incsearch highlight during an explicit redraw. | Open |
+| [Zellij #6209](https://github.com/zellij-org/zellij/pull/6209) | Hide the session counter when the session indicator is disabled at runtime (fixes #5965). | Open |
 
 [All open PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Aopen+-user%3Ajuliosuas)
 
