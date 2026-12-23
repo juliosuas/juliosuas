@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://juliosuas.pages.dev"><img alt="Portfolio: juliosuas.pages.dev" src="https://img.shields.io/badge/PORTFOLIO-juliosuas.pages.dev-115e59?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/EXPLORE-PROJECTS-115e59?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="90 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-90_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="91 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-91_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/juliosuas?style=for-the-badge&amp;logo=github&amp;label=FOLLOWERS&amp;labelColor=0b1220&amp;color=115e59"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Repository stars" src="https://img.shields.io/github/stars/juliosuas?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=STARS&amp;labelColor=0b1220&amp;color=115e59"></a>
 </p>
@@ -21,14 +21,14 @@
 
 I build security tooling and contribute upstream to open-source Python and TypeScript projects.
 
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 90 merged PRs, stack"></p>
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 91 merged PRs, stack"></p>
 
 <img src="./assets/win-upstream.svg" width="100%" alt="Upstream work window">
 
 ### Hall of Fame
 
 <p>
-  <strong>90</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>20</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>31</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>16</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 23, 2026</sub>
+  <strong>91</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>21</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>31</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>16</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 23, 2026</sub>
 </p>
 
 <table>
@@ -131,6 +131,11 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   <tr>
     <td width="44" align="center"><a href="https://github.com/mvt-project"><img src="https://github.com/mvt-project.png?size=96" width="32" height="32" loading="lazy" alt="MVT · mvt logo"></a></td>
     <td><a href="https://github.com/mvt-project/mvt"><strong>MVT · mvt</strong></a><br><sub>mvt-project/mvt</sub></td>
+    <td align="right"><strong>1</strong></td>
+  </tr>
+  <tr>
+    <td width="44" align="center"><a href="https://github.com/sherlock-project"><img src="https://github.com/sherlock-project.png?size=96" width="32" height="32" loading="lazy" alt="Sherlock logo"></a></td>
+    <td><a href="https://github.com/sherlock-project/sherlock"><strong>Sherlock</strong></a><br><sub>sherlock-project/sherlock</sub></td>
     <td align="right"><strong>1</strong></td>
   </tr>
 </table>
@@ -291,7 +296,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <img src="./assets/win-allprs.svg" width="100%" alt="All merged PRs window">
 
 <details>
-<summary><strong>90 merged PRs across 20 upstream repositories · full list</strong></summary>
+<summary><strong>91 merged PRs across 21 upstream repositories · full list</strong></summary>
 <br>
 
 As of December 23, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
@@ -430,6 +435,10 @@ As of December 23, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
     <td><a href="https://github.com/mvt-project/mvt"><strong>mvt-project/mvt</strong></a><br><sub>1 merged</sub></td>
     <td><a href="https://github.com/mvt-project/mvt/pull/1014"><code>#1014</code></a> android: verify hashes.csv in check-androidqf before running modules</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/sherlock-project/sherlock"><strong>sherlock-project/sherlock</strong></a><br><sub>1 merged</sub></td>
+    <td><a href="https://github.com/sherlock-project/sherlock/pull/3090"><code>#3090</code></a> ci: skip modified target validation when no targets changed</td>
+  </tr>
 </table>
 </details>
 
@@ -441,7 +450,7 @@ As of December 23, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
 <summary><strong>Open PRs</strong></summary>
 <br>
 
-Selected from 24 open upstream PRs as of December 23, 2026.
+Selected from 23 open upstream PRs as of December 23, 2026.
 
 | Project | Proposed change | Status |
 | --- | --- | --- |
