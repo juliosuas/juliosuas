@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://juliosuas.pages.dev"><img alt="Portfolio: juliosuas.pages.dev" src="https://img.shields.io/badge/PORTFOLIO-juliosuas.pages.dev-115e59?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/EXPLORE-PROJECTS-115e59?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="91 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-91_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="93 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-93_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/juliosuas?style=for-the-badge&amp;logo=github&amp;label=FOLLOWERS&amp;labelColor=0b1220&amp;color=115e59"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Repository stars" src="https://img.shields.io/github/stars/juliosuas?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=STARS&amp;labelColor=0b1220&amp;color=115e59"></a>
 </p>
@@ -21,14 +21,14 @@
 
 I build security tooling and contribute upstream to open-source Python and TypeScript projects.
 
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 91 merged PRs, stack"></p>
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 93 merged PRs, stack"></p>
 
 <img src="./assets/win-upstream.svg" width="100%" alt="Upstream work window">
 
 ### Hall of Fame
 
 <p>
-  <strong>91</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>21</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>31</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>16</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 23, 2026</sub>
+  <strong>93</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>21</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>33</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>16</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 25, 2026</sub>
 </p>
 
 <table>
@@ -36,7 +36,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   <tr>
     <td width="44" align="center"><a href="https://github.com/soxoj"><img src="https://github.com/soxoj.png?size=96" width="32" height="32" loading="lazy" alt="Maigret logo"></a></td>
     <td><a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a><br><sub>soxoj/maigret</sub></td>
-    <td align="right"><strong>31</strong></td>
+    <td align="right"><strong>33</strong></td>
   </tr>
   <tr>
     <td width="44" align="center"><a href="https://github.com/OWASP"><img src="https://github.com/OWASP.png?size=96" width="32" height="32" loading="lazy" alt="OWASP · Agent Security Regression Harness logo"></a></td>
@@ -193,8 +193,8 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=112" width="56" height="56" loading="lazy" alt="Maigret logo"></a></td>
-    <td><strong>Maigret</strong> · 31 merged PRs<br>
-      <a href="https://github.com/soxoj/maigret/pull/3829"><code>#3829</code></a> · <a href="https://github.com/soxoj/maigret/pull/3818"><code>#3818</code></a> · <a href="https://github.com/soxoj/maigret/pull/3817"><code>#3817</code></a> · <a href="https://github.com/soxoj/maigret/pull/3808"><code>#3808</code></a> · <a href="https://github.com/soxoj/maigret/pull/3807"><code>#3807</code></a> · <a href="https://github.com/soxoj/maigret/pull/3803"><code>#3803</code></a> · <a href="https://github.com/soxoj/maigret/pull/3805"><code>#3805</code></a> · <a href="https://github.com/soxoj/maigret/pull/3804"><code>#3804</code></a> · <a href="https://github.com/soxoj/maigret/pull/3589"><code>#3589</code></a> · <a href="https://github.com/soxoj/maigret/pull/3591"><code>#3591</code></a> · <a href="https://github.com/soxoj/maigret/pull/3679"><code>#3679</code></a> · <a href="https://github.com/soxoj/maigret/pull/3678"><code>#3678</code></a> · <a href="https://github.com/soxoj/maigret/pull/3657"><code>#3657</code></a> · <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> · <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> · <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> · <a href="https://github.com/soxoj/maigret/pull/3100"><code>#3100</code></a> · <a href="https://github.com/soxoj/maigret/pull/3121"><code>#3121</code></a> · <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> · <a href="https://github.com/soxoj/maigret/pull/3024"><code>#3024</code></a> · <a href="https://github.com/soxoj/maigret/pull/2930"><code>#2930</code></a> · Explained a malformed <code>--db</code> instead of falling back silently, moved 8 forum urlMain values and 8 more enabled site profile URLs from http to https, fixed the Esate check and disabled three broken sites, moved 25 enabled site profile URLs from http to https, added a shared Mastodon lookup engine, fixed or disabled false-positive site checks (Xing, Pychess, Southklad, and more), added the manifest modern XMind readers need, and improved status-code detection in site submission. Later fixes name unknown <code>--site</code>/<code>--tags</code> values and suggest close matches, and anchor the Pedsovet, Radiokot, and OpenNet checks on stable page evidence. The VC.ru, DTF, Medikforum, and Pogovorim checks now read profile or blog pages instead of retired search endpoints. The Velog check now uses the public GraphQL user lookup instead of the profile status, which answered HTTP 200 for any username (fixes <a href="https://github.com/soxoj/maigret/issues/3826">#3826</a>).<br>
+    <td><strong>Maigret</strong> · 33 merged PRs<br>
+      <a href="https://github.com/soxoj/maigret/pull/3588"><code>#3588</code></a> · <a href="https://github.com/soxoj/maigret/pull/3898"><code>#3898</code></a> · <a href="https://github.com/soxoj/maigret/pull/3829"><code>#3829</code></a> · <a href="https://github.com/soxoj/maigret/pull/3818"><code>#3818</code></a> · <a href="https://github.com/soxoj/maigret/pull/3817"><code>#3817</code></a> · <a href="https://github.com/soxoj/maigret/pull/3808"><code>#3808</code></a> · <a href="https://github.com/soxoj/maigret/pull/3807"><code>#3807</code></a> · <a href="https://github.com/soxoj/maigret/pull/3803"><code>#3803</code></a> · <a href="https://github.com/soxoj/maigret/pull/3805"><code>#3805</code></a> · <a href="https://github.com/soxoj/maigret/pull/3804"><code>#3804</code></a> · <a href="https://github.com/soxoj/maigret/pull/3589"><code>#3589</code></a> · <a href="https://github.com/soxoj/maigret/pull/3591"><code>#3591</code></a> · <a href="https://github.com/soxoj/maigret/pull/3679"><code>#3679</code></a> · <a href="https://github.com/soxoj/maigret/pull/3678"><code>#3678</code></a> · <a href="https://github.com/soxoj/maigret/pull/3657"><code>#3657</code></a> · <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> · <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> · <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> · <a href="https://github.com/soxoj/maigret/pull/3100"><code>#3100</code></a> · <a href="https://github.com/soxoj/maigret/pull/3121"><code>#3121</code></a> · <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> · <a href="https://github.com/soxoj/maigret/pull/3024"><code>#3024</code></a> · <a href="https://github.com/soxoj/maigret/pull/2930"><code>#2930</code></a> · Explained a malformed <code>--db</code> instead of falling back silently, moved 8 forum urlMain values and 8 more enabled site profile URLs from http to https, fixed the Esate check and disabled three broken sites, moved 25 enabled site profile URLs from http to https, added a shared Mastodon lookup engine, fixed or disabled false-positive site checks (Xing, Pychess, Southklad, and more), added the manifest modern XMind readers need, and improved status-code detection in site submission. Later fixes name unknown <code>--site</code>/<code>--tags</code> values and suggest close matches, and anchor the Pedsovet, Radiokot, and OpenNet checks on stable page evidence. The VC.ru, DTF, Medikforum, and Pogovorim checks now read profile or blog pages instead of retired search endpoints. The Velog check now uses the public GraphQL user lookup instead of the profile status, which answered HTTP 200 for any username (fixes <a href="https://github.com/soxoj/maigret/issues/3826">#3826</a>). The xgm.guru check now anchors on the page title and reads a 403 as not found, and a <code>--proxy</code> value with no scheme or host is rejected before anything runs, with credentials kept out of the error.<br>
       <sub>Python · OSINT · HTTP evidence · report compatibility</sub>
     </td>
   </tr>
@@ -296,15 +296,15 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <img src="./assets/win-allprs.svg" width="100%" alt="All merged PRs window">
 
 <details>
-<summary><strong>91 merged PRs across 21 upstream repositories · full list</strong></summary>
+<summary><strong>93 merged PRs across 21 upstream repositories · full list</strong></summary>
 <br>
 
-As of December 23, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
+As of December 25, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
 
 <table>
   <tr><th align="left">Upstream</th><th align="left">Merged contributions</th></tr>
   <tr>
-    <td><a href="https://github.com/soxoj/maigret"><strong>soxoj/maigret</strong></a><br><sub>31 merged</sub></td>
+    <td><a href="https://github.com/soxoj/maigret"><strong>soxoj/maigret</strong></a><br><sub>33 merged</sub></td>
     <td><a href="https://github.com/soxoj/maigret/pull/2318"><code>#2318</code></a> feat: add cybersecurity platforms + re-enable Root-Me<br>
       <a href="https://github.com/soxoj/maigret/pull/2442"><code>#2442</code></a> fix(data): update InterPals absence string to match current site response<br>
       <a href="https://github.com/soxoj/maigret/pull/2558"><code>#2558</code></a> test: loosen executor timing upper bounds for slower CI<br>
@@ -335,7 +335,9 @@ As of December 23, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
       <a href="https://github.com/soxoj/maigret/pull/3808"><code>#3808</code></a> DTF: check the blog page instead of the retired subsite search<br>
       <a href="https://github.com/soxoj/maigret/pull/3817"><code>#3817</code></a> Medikforum: check the profile page instead of the retired forum search<br>
       <a href="https://github.com/soxoj/maigret/pull/3818"><code>#3818</code></a> Pogovorim: check the profile page instead of the retired forum search<br>
-      <a href="https://github.com/soxoj/maigret/pull/3829"><code>#3829</code></a> Velog: check the public GraphQL user lookup instead of the profile status (#3826)</td>
+      <a href="https://github.com/soxoj/maigret/pull/3829"><code>#3829</code></a> Velog: check the public GraphQL user lookup instead of the profile status (#3826)<br>
+      <a href="https://github.com/soxoj/maigret/pull/3898"><code>#3898</code></a> xgm.guru: anchor the profile check on the page title and read a 403 as not found<br>
+      <a href="https://github.com/soxoj/maigret/pull/3588"><code>#3588</code></a> fix(cli): reject a --proxy value with no scheme or host</td>
   </tr>
   <tr>
     <td><a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills"><strong>mukul975/Anthropic-Cybersecurity-Skills</strong></a><br><sub>8 merged</sub></td>
@@ -450,18 +452,18 @@ As of December 23, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
 <summary><strong>Open PRs</strong></summary>
 <br>
 
-Selected from 23 open upstream PRs as of December 23, 2026.
+Selected from 38 open upstream PRs as of December 25, 2026.
 
 | Project | Proposed change | Status |
 | --- | --- | --- |
 | [CycloneDX · cyclonedx-python-lib #1064](https://github.com/CycloneDX/cyclonedx-python-lib/pull/1064) | Add citations to Bom for CycloneDX v1.7. | Approved |
 | [Nous Research · Hermes Agent #166962](https://github.com/NousResearch/hermes-agent/pull/166962) | Make browser close-profile find the `SingletonLock` owner and report a browser that survives closing. | Open |
-| [Maigret #3588](https://github.com/soxoj/maigret/pull/3588) | Reject a `--proxy` value with no scheme or host, and redact credentials in the error. | Open |
 | [Maigret #3573](https://github.com/soxoj/maigret/pull/3573) | Finish the `--submit` mode enhancements (#2668), on top of #3066. | Open |
 | [codehubbers · mesh #24](https://github.com/codehubbers/mesh/pull/24) | Z3 model of the cookie gate, byte budget, and allocation bound. | Changes requested |
 | [Microsoft · PyRIT #5266](https://github.com/microsoft/PyRIT/pull/5266) | Rerun a saved scan with its exact seed groups from the GUI (#2757 part 2). | Approved |
 | [Neovim #43425](https://github.com/neovim/neovim/pull/43425) | Keep the incsearch highlight during an explicit redraw. | Open |
 | [Zellij #6209](https://github.com/zellij-org/zellij/pull/6209) | Hide the session counter when the session indicator is disabled at runtime (fixes #5965). | Open |
+| [Checkov #8044](https://github.com/bridgecrewio/checkov/pull/8044) | Treat referenced KMS attributes that are unknown until apply as set in Terraform plan scans. | Open |
 
 [All open PRs →](https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Aopen+-user%3Ajuliosuas)
 
