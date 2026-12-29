@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://juliosuas.pages.dev"><img alt="Portfolio: juliosuas.pages.dev" src="https://img.shields.io/badge/PORTFOLIO-juliosuas.pages.dev-115e59?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/EXPLORE-PROJECTS-115e59?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="99 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-99_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="102 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-102_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/juliosuas?style=for-the-badge&amp;logo=github&amp;label=FOLLOWERS&amp;labelColor=0b1220&amp;color=115e59"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Repository stars" src="https://img.shields.io/github/stars/juliosuas?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=STARS&amp;labelColor=0b1220&amp;color=115e59"></a>
 </p>
@@ -21,14 +21,14 @@
 
 I build security tooling and contribute upstream to open-source Python and TypeScript projects.
 
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 99 merged PRs, stack"></p>
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 102 merged PRs, stack"></p>
 
 <img src="./assets/win-upstream.svg" width="100%" alt="Upstream work window">
 
 ### Hall of Fame
 
 <p>
-  <strong>99</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>21</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>39</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>16</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 28, 2026</sub>
+  <strong>102</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>21</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>41</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>17</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 29, 2026</sub>
 </p>
 
 <table>
@@ -36,7 +36,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   <tr>
     <td width="44" align="center"><a href="https://github.com/soxoj"><img src="https://github.com/soxoj.png?size=96" width="32" height="32" loading="lazy" alt="Maigret logo"></a></td>
     <td><a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a><br><sub>soxoj/maigret</sub></td>
-    <td align="right"><strong>39</strong></td>
+    <td align="right"><strong>41</strong></td>
   </tr>
   <tr>
     <td width="44" align="center"><a href="https://github.com/OWASP"><img src="https://github.com/OWASP.png?size=96" width="32" height="32" loading="lazy" alt="OWASP · Agent Security Regression Harness logo"></a></td>
@@ -46,7 +46,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   <tr>
     <td width="44" align="center"><a href="https://github.com/microsoft"><img src="https://github.com/microsoft.png?size=96" width="32" height="32" loading="lazy" alt="Microsoft · PyRIT logo"></a></td>
     <td><a href="https://github.com/microsoft/PyRIT"><strong>Microsoft · PyRIT</strong></a><br><sub>microsoft/PyRIT</sub></td>
-    <td align="right"><strong>16</strong></td>
+    <td align="right"><strong>17</strong></td>
   </tr>
   <tr>
     <td width="44" align="center"><a href="https://github.com/TexasInstruments"><img src="https://github.com/TexasInstruments.png?size=96" width="32" height="32" loading="lazy" alt="Texas Instruments · open-pru logo"></a></td>
@@ -171,7 +171,8 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <table>
   <tr>
     <td width="72" align="center"><a href="https://github.com/microsoft/PyRIT"><img src="https://github.com/microsoft.png?size=112" width="56" height="56" loading="lazy" alt="Microsoft logo"></a></td>
-    <td><strong>Microsoft · PyRIT</strong> · 16 merged PRs<br>
+    <td><strong>Microsoft · PyRIT</strong> · 17 merged PRs<br>
+      <a href="https://github.com/microsoft/PyRIT/pull/5266"><code>#5266</code></a> · Saved seed groups shown when rerunning a scan in the GUI (part of <a href="https://github.com/microsoft/PyRIT/issues/2757">#2757</a>, part 2)<br>
       <a href="https://github.com/microsoft/PyRIT/pull/5328"><code>#5328</code></a> · Request-local grammar for <code>OpenAIResponseTarget</code>, so one request can carry its own grammar (part of <a href="https://github.com/microsoft/PyRIT/issues/949">#949</a>, part 1)<br>
       <a href="https://github.com/microsoft/PyRIT/pull/4099"><code>#4099</code></a> · Backend for exact dataset example selection in scenario estimates, launch, and resume (part of <a href="https://github.com/microsoft/PyRIT/issues/2757">#2757</a>)<br>
       <a href="https://github.com/microsoft/PyRIT/pull/4738"><code>#4738</code></a> · Prefetch of likely next screens during idle time after startup (follow-up to <a href="https://github.com/microsoft/PyRIT/pull/4423">#4423</a>)<br>
@@ -193,8 +194,8 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=112" width="56" height="56" loading="lazy" alt="Maigret logo"></a></td>
-    <td><strong>Maigret</strong> · 39 merged PRs<br>
-      <a href="https://github.com/soxoj/maigret/pull/3939"><code>#3939</code></a> · <a href="https://github.com/soxoj/maigret/pull/3937"><code>#3937</code></a> · <a href="https://github.com/soxoj/maigret/pull/3938"><code>#3938</code></a> · <a href="https://github.com/soxoj/maigret/pull/3940"><code>#3940</code></a> · <a href="https://github.com/soxoj/maigret/pull/3918"><code>#3918</code></a> · <a href="https://github.com/soxoj/maigret/pull/3925"><code>#3925</code></a> · <a href="https://github.com/soxoj/maigret/pull/3588"><code>#3588</code></a> · <a href="https://github.com/soxoj/maigret/pull/3898"><code>#3898</code></a> · <a href="https://github.com/soxoj/maigret/pull/3829"><code>#3829</code></a> · <a href="https://github.com/soxoj/maigret/pull/3818"><code>#3818</code></a> · <a href="https://github.com/soxoj/maigret/pull/3817"><code>#3817</code></a> · <a href="https://github.com/soxoj/maigret/pull/3808"><code>#3808</code></a> · <a href="https://github.com/soxoj/maigret/pull/3807"><code>#3807</code></a> · <a href="https://github.com/soxoj/maigret/pull/3803"><code>#3803</code></a> · <a href="https://github.com/soxoj/maigret/pull/3805"><code>#3805</code></a> · <a href="https://github.com/soxoj/maigret/pull/3804"><code>#3804</code></a> · <a href="https://github.com/soxoj/maigret/pull/3589"><code>#3589</code></a> · <a href="https://github.com/soxoj/maigret/pull/3591"><code>#3591</code></a> · <a href="https://github.com/soxoj/maigret/pull/3679"><code>#3679</code></a> · <a href="https://github.com/soxoj/maigret/pull/3678"><code>#3678</code></a> · <a href="https://github.com/soxoj/maigret/pull/3657"><code>#3657</code></a> · <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> · <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> · <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> · <a href="https://github.com/soxoj/maigret/pull/3100"><code>#3100</code></a> · <a href="https://github.com/soxoj/maigret/pull/3121"><code>#3121</code></a> · <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> · <a href="https://github.com/soxoj/maigret/pull/3024"><code>#3024</code></a> · <a href="https://github.com/soxoj/maigret/pull/2930"><code>#2930</code></a> · Explained a malformed <code>--db</code> instead of falling back silently, moved 8 forum urlMain values and 8 more enabled site profile URLs from http to https, fixed the Esate check and disabled three broken sites, moved 25 enabled site profile URLs from http to https, added a shared Mastodon lookup engine, fixed or disabled false-positive site checks (Xing, Pychess, Southklad, and more), added the manifest modern XMind readers need, and improved status-code detection in site submission. Later fixes name unknown <code>--site</code>/<code>--tags</code> values and suggest close matches, and anchor the Pedsovet, Radiokot, and OpenNet checks on stable page evidence. The VC.ru, DTF, Medikforum, and Pogovorim checks now read profile or blog pages instead of retired search endpoints. The Velog check now uses the public GraphQL user lookup instead of the profile status, which answered HTTP 200 for any username (fixes <a href="https://github.com/soxoj/maigret/issues/3826">#3826</a>). The xgm.guru check now anchors on the page title and reads a 403 as not found, and a <code>--proxy</code> value with no scheme or host is rejected before anything runs, with credentials kept out of the error. A malformed <code>--tor-proxy</code> or <code>--i2p-proxy</code> is now rejected at startup, and a <code>--web</code> port outside 1-65535 is rejected instead of crashing or binding another port. The Likee check now uses the public profile detail endpoint instead of the profile page, Markdown in the summary of the Markdown report is escaped, an invalid timeout from a settings file is rejected the way <code>--timeout</code> is rejected, and the BeReal check also matches the preview-card <code>og:image</code> on profile pages.<br>
+    <td><strong>Maigret</strong> · 41 merged PRs<br>
+      <a href="https://github.com/soxoj/maigret/pull/3966"><code>#3966</code></a> · <a href="https://github.com/soxoj/maigret/pull/3968"><code>#3968</code></a> · <a href="https://github.com/soxoj/maigret/pull/3939"><code>#3939</code></a> · <a href="https://github.com/soxoj/maigret/pull/3937"><code>#3937</code></a> · <a href="https://github.com/soxoj/maigret/pull/3938"><code>#3938</code></a> · <a href="https://github.com/soxoj/maigret/pull/3940"><code>#3940</code></a> · <a href="https://github.com/soxoj/maigret/pull/3918"><code>#3918</code></a> · <a href="https://github.com/soxoj/maigret/pull/3925"><code>#3925</code></a> · <a href="https://github.com/soxoj/maigret/pull/3588"><code>#3588</code></a> · <a href="https://github.com/soxoj/maigret/pull/3898"><code>#3898</code></a> · <a href="https://github.com/soxoj/maigret/pull/3829"><code>#3829</code></a> · <a href="https://github.com/soxoj/maigret/pull/3818"><code>#3818</code></a> · <a href="https://github.com/soxoj/maigret/pull/3817"><code>#3817</code></a> · <a href="https://github.com/soxoj/maigret/pull/3808"><code>#3808</code></a> · <a href="https://github.com/soxoj/maigret/pull/3807"><code>#3807</code></a> · <a href="https://github.com/soxoj/maigret/pull/3803"><code>#3803</code></a> · <a href="https://github.com/soxoj/maigret/pull/3805"><code>#3805</code></a> · <a href="https://github.com/soxoj/maigret/pull/3804"><code>#3804</code></a> · <a href="https://github.com/soxoj/maigret/pull/3589"><code>#3589</code></a> · <a href="https://github.com/soxoj/maigret/pull/3591"><code>#3591</code></a> · <a href="https://github.com/soxoj/maigret/pull/3679"><code>#3679</code></a> · <a href="https://github.com/soxoj/maigret/pull/3678"><code>#3678</code></a> · <a href="https://github.com/soxoj/maigret/pull/3657"><code>#3657</code></a> · <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> · <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> · <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> · <a href="https://github.com/soxoj/maigret/pull/3100"><code>#3100</code></a> · <a href="https://github.com/soxoj/maigret/pull/3121"><code>#3121</code></a> · <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> · <a href="https://github.com/soxoj/maigret/pull/3024"><code>#3024</code></a> · <a href="https://github.com/soxoj/maigret/pull/2930"><code>#2930</code></a> · Explained a malformed <code>--db</code> instead of falling back silently, moved 8 forum urlMain values and 8 more enabled site profile URLs from http to https, fixed the Esate check and disabled three broken sites, moved 25 enabled site profile URLs from http to https, added a shared Mastodon lookup engine, fixed or disabled false-positive site checks (Xing, Pychess, Southklad, and more), added the manifest modern XMind readers need, and improved status-code detection in site submission. Later fixes name unknown <code>--site</code>/<code>--tags</code> values and suggest close matches, and anchor the Pedsovet, Radiokot, and OpenNet checks on stable page evidence. The VC.ru, DTF, Medikforum, and Pogovorim checks now read profile or blog pages instead of retired search endpoints. The Velog check now uses the public GraphQL user lookup instead of the profile status, which answered HTTP 200 for any username (fixes <a href="https://github.com/soxoj/maigret/issues/3826">#3826</a>). The xgm.guru check now anchors on the page title and reads a 403 as not found, and a <code>--proxy</code> value with no scheme or host is rejected before anything runs, with credentials kept out of the error. A malformed <code>--tor-proxy</code> or <code>--i2p-proxy</code> is now rejected at startup, and a <code>--web</code> port outside 1-65535 is rejected instead of crashing or binding another port. The Likee check now uses the public profile detail endpoint instead of the profile page, Markdown in the summary of the Markdown report is escaped, an invalid timeout from a settings file is rejected the way <code>--timeout</code> is rejected, and the BeReal check also matches the preview-card <code>og:image</code> on profile pages. The wer-weiss-was.de check now uses the HTML profile page instead of the Discourse JSON probe, and an <code>--input-file</code> that is not UTF-8 is reported instead of crashing.<br>
       <sub>Python · OSINT · HTTP evidence · report compatibility</sub>
     </td>
   </tr>
@@ -296,15 +297,15 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <img src="./assets/win-allprs.svg" width="100%" alt="All merged PRs window">
 
 <details>
-<summary><strong>99 merged PRs across 21 upstream repositories · full list</strong></summary>
+<summary><strong>102 merged PRs across 21 upstream repositories · full list</strong></summary>
 <br>
 
-As of December 28, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
+As of December 29, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
 
 <table>
   <tr><th align="left">Upstream</th><th align="left">Merged contributions</th></tr>
   <tr>
-    <td><a href="https://github.com/soxoj/maigret"><strong>soxoj/maigret</strong></a><br><sub>39 merged</sub></td>
+    <td><a href="https://github.com/soxoj/maigret"><strong>soxoj/maigret</strong></a><br><sub>41 merged</sub></td>
     <td><a href="https://github.com/soxoj/maigret/pull/2318"><code>#2318</code></a> feat: add cybersecurity platforms + re-enable Root-Me<br>
       <a href="https://github.com/soxoj/maigret/pull/2442"><code>#2442</code></a> fix(data): update InterPals absence string to match current site response<br>
       <a href="https://github.com/soxoj/maigret/pull/2558"><code>#2558</code></a> test: loosen executor timing upper bounds for slower CI<br>
@@ -343,7 +344,9 @@ As of December 28, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
       <a href="https://github.com/soxoj/maigret/pull/3940"><code>#3940</code></a> Likee: check the public profile detail endpoint instead of the profile page<br>
       <a href="https://github.com/soxoj/maigret/pull/3938"><code>#3938</code></a> Escape Markdown in the summary of the Markdown report<br>
       <a href="https://github.com/soxoj/maigret/pull/3937"><code>#3937</code></a> Reject an invalid timeout from a settings file the way --timeout is rejected<br>
-      <a href="https://github.com/soxoj/maigret/pull/3939"><code>#3939</code></a> BeReal: also match the preview-card og:image on profile pages</td>
+      <a href="https://github.com/soxoj/maigret/pull/3939"><code>#3939</code></a> BeReal: also match the preview-card og:image on profile pages<br>
+      <a href="https://github.com/soxoj/maigret/pull/3968"><code>#3968</code></a> wer-weiss-was.de: check the HTML profile page instead of the Discourse JSON probe<br>
+      <a href="https://github.com/soxoj/maigret/pull/3966"><code>#3966</code></a> Report an --input-file that is not UTF-8 instead of crashing</td>
   </tr>
   <tr>
     <td><a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills"><strong>mukul975/Anthropic-Cybersecurity-Skills</strong></a><br><sub>8 merged</sub></td>
@@ -357,8 +360,8 @@ As of December 28, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
       <a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills/pull/29"><code>#29</code></a> Add skill: detecting-lateral-movement-with-zeek (fixes #5)</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/microsoft/PyRIT"><strong>microsoft/PyRIT</strong></a><br><sub>16 merged</sub></td>
-    <td><a href="https://github.com/microsoft/PyRIT/pull/5328"><code>#5328</code></a> FEAT: Request-local grammar for OpenAIResponseTarget (#949 part 1)<br><a href="https://github.com/microsoft/PyRIT/pull/4738"><code>#4738</code></a> PERF: Prefetch likely next screens during idle time after startup<br><a href="https://github.com/microsoft/PyRIT/pull/4099"><code>#4099</code></a> FEAT: Exact dataset example selection contract (backend, #2757 part 1)<br><a href="https://github.com/microsoft/PyRIT/pull/4162"><code>#4162</code></a> MAINT Extract ChatWindow send workflow into a reducer<br><a href="https://github.com/microsoft/PyRIT/pull/3812"><code>#3812</code></a> MAINT Extract copy and branch workflows from ChatWindow into useConversationCopy<br><a href="https://github.com/microsoft/PyRIT/pull/3850"><code>#3850</code></a> MAINT Migrate ConversationRetryReason to StrEnum (P311-17)<br><a href="https://github.com/microsoft/PyRIT/pull/3779"><code>#3779</code></a> MAINT Return Self from AdversarialPrompts.from_metadata (P311-01)<br><a href="https://github.com/microsoft/PyRIT/pull/3626"><code>#3626</code></a> MAINT Return Self from WebSearchConfig.from_metadata (P311-01)<br><a href="https://github.com/microsoft/PyRIT/pull/3601"><code>#3601</code></a> MAINT Make CodeAttackConverter encoding dispatch exhaustive (P311-03)<br><a href="https://github.com/microsoft/PyRIT/pull/3529"><code>#3529</code></a> MAINT Return Self from HarmDefinition.from_yaml (P311-01)<br><a href="https://github.com/microsoft/PyRIT/pull/3470"><code>#3470</code></a> MAINT Return Self from TagQuery factory classmethods (P311-01)<br><a href="https://github.com/microsoft/PyRIT/pull/3369"><code>#3369</code></a> MAINT Extract score, objective and export from ChatWindow into hooks<br><a href="https://github.com/microsoft/PyRIT/pull/3310"><code>#3310</code></a> MAINT Extract conversation loading from ChatWindow into useConversationMessages<br><a href="https://github.com/microsoft/PyRIT/pull/3251"><code>#3251</code></a> FEAT: Share image, audio, and video previews with dataset details<br><a href="https://github.com/microsoft/PyRIT/pull/3163"><code>#3163</code></a> FEAT: Add dataset example table and seed detail view<br><a href="https://github.com/microsoft/PyRIT/pull/3071"><code>#3071</code></a> FEAT: Add dataset catalog navigation and cards</td>
+    <td><a href="https://github.com/microsoft/PyRIT"><strong>microsoft/PyRIT</strong></a><br><sub>17 merged</sub></td>
+    <td><a href="https://github.com/microsoft/PyRIT/pull/5266"><code>#5266</code></a> FEAT: Show the saved seed groups when rerunning a scan in the GUI<br><a href="https://github.com/microsoft/PyRIT/pull/5328"><code>#5328</code></a> FEAT: Request-local grammar for OpenAIResponseTarget (#949 part 1)<br><a href="https://github.com/microsoft/PyRIT/pull/4738"><code>#4738</code></a> PERF: Prefetch likely next screens during idle time after startup<br><a href="https://github.com/microsoft/PyRIT/pull/4099"><code>#4099</code></a> FEAT: Exact dataset example selection contract (backend, #2757 part 1)<br><a href="https://github.com/microsoft/PyRIT/pull/4162"><code>#4162</code></a> MAINT Extract ChatWindow send workflow into a reducer<br><a href="https://github.com/microsoft/PyRIT/pull/3812"><code>#3812</code></a> MAINT Extract copy and branch workflows from ChatWindow into useConversationCopy<br><a href="https://github.com/microsoft/PyRIT/pull/3850"><code>#3850</code></a> MAINT Migrate ConversationRetryReason to StrEnum (P311-17)<br><a href="https://github.com/microsoft/PyRIT/pull/3779"><code>#3779</code></a> MAINT Return Self from AdversarialPrompts.from_metadata (P311-01)<br><a href="https://github.com/microsoft/PyRIT/pull/3626"><code>#3626</code></a> MAINT Return Self from WebSearchConfig.from_metadata (P311-01)<br><a href="https://github.com/microsoft/PyRIT/pull/3601"><code>#3601</code></a> MAINT Make CodeAttackConverter encoding dispatch exhaustive (P311-03)<br><a href="https://github.com/microsoft/PyRIT/pull/3529"><code>#3529</code></a> MAINT Return Self from HarmDefinition.from_yaml (P311-01)<br><a href="https://github.com/microsoft/PyRIT/pull/3470"><code>#3470</code></a> MAINT Return Self from TagQuery factory classmethods (P311-01)<br><a href="https://github.com/microsoft/PyRIT/pull/3369"><code>#3369</code></a> MAINT Extract score, objective and export from ChatWindow into hooks<br><a href="https://github.com/microsoft/PyRIT/pull/3310"><code>#3310</code></a> MAINT Extract conversation loading from ChatWindow into useConversationMessages<br><a href="https://github.com/microsoft/PyRIT/pull/3251"><code>#3251</code></a> FEAT: Share image, audio, and video previews with dataset details<br><a href="https://github.com/microsoft/PyRIT/pull/3163"><code>#3163</code></a> FEAT: Add dataset example table and seed detail view<br><a href="https://github.com/microsoft/PyRIT/pull/3071"><code>#3071</code></a> FEAT: Add dataset catalog navigation and cards</td>
   </tr>
   <tr>
     <td><a href="https://github.com/mitmproxy/mitmproxy"><strong>mitmproxy/mitmproxy</strong></a><br><sub>4 merged</sub></td>
@@ -458,7 +461,7 @@ As of December 28, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
 <summary><strong>Open PRs</strong></summary>
 <br>
 
-Selected from 41 open upstream PRs as of December 27, 2026.
+Selected from 42 open upstream PRs as of December 29, 2026.
 
 | Project | Proposed change | Status |
 | --- | --- | --- |
@@ -466,7 +469,6 @@ Selected from 41 open upstream PRs as of December 27, 2026.
 | [Nous Research · Hermes Agent #166962](https://github.com/NousResearch/hermes-agent/pull/166962) | Make browser close-profile find the `SingletonLock` owner and report a browser that survives closing. | Open |
 | [Maigret #3573](https://github.com/soxoj/maigret/pull/3573) | Finish the `--submit` mode enhancements (#2668), on top of #3066. | Open |
 | [codehubbers · mesh #24](https://github.com/codehubbers/mesh/pull/24) | Z3 model of the cookie gate, byte budget, and allocation bound. | Changes requested |
-| [Microsoft · PyRIT #5266](https://github.com/microsoft/PyRIT/pull/5266) | Rerun a saved scan with its exact seed groups from the GUI (#2757 part 2). | Approved |
 | [Neovim #43425](https://github.com/neovim/neovim/pull/43425) | Keep the incsearch highlight during an explicit redraw. | Open |
 | [Zellij #6209](https://github.com/zellij-org/zellij/pull/6209) | Hide the session counter when the session indicator is disabled at runtime (fixes #5965). | Open |
 | [Checkov #8044](https://github.com/bridgecrewio/checkov/pull/8044) | Treat referenced KMS attributes that are unknown until apply as set in Terraform plan scans. | Open |
