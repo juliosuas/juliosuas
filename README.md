@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://juliosuas.pages.dev"><img alt="Portfolio: juliosuas.pages.dev" src="https://img.shields.io/badge/PORTFOLIO-juliosuas.pages.dev-115e59?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/EXPLORE-PROJECTS-115e59?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="111 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-111_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas"><img alt="134 merged upstream PRs" src="https://img.shields.io/badge/UPSTREAM_PRS-134_MERGED-115e59?style=for-the-badge&amp;logo=git&amp;logoColor=5eead4&amp;labelColor=0b1220"></a>
   <a href="https://github.com/juliosuas?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/juliosuas?style=for-the-badge&amp;logo=github&amp;label=FOLLOWERS&amp;labelColor=0b1220&amp;color=115e59"></a>
   <a href="https://github.com/juliosuas?tab=repositories"><img alt="Repository stars" src="https://img.shields.io/github/stars/juliosuas?affiliations=OWNER&amp;style=for-the-badge&amp;logo=github&amp;label=STARS&amp;labelColor=0b1220&amp;color=115e59"></a>
 </p>
@@ -21,14 +21,14 @@
 
 I build security tooling and contribute upstream to open-source Python and TypeScript projects.
 
-<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 111 merged PRs, stack"></p>
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, 134 merged PRs, stack"></p>
 
 <img src="./assets/win-upstream.svg" width="100%" alt="Upstream work window">
 
 ### Hall of Fame
 
 <p>
-  <strong>111</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>21</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>50</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>17</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 31, 2026</sub>
+  <strong>134</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>23</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>71</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>17</strong> in PyRIT&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of January 1, 2027</sub>
 </p>
 
 <table>
@@ -36,7 +36,7 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   <tr>
     <td width="44" align="center"><a href="https://github.com/soxoj"><img src="https://github.com/soxoj.png?size=96" width="32" height="32" loading="lazy" alt="Maigret logo"></a></td>
     <td><a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a><br><sub>soxoj/maigret</sub></td>
-    <td align="right"><strong>50</strong></td>
+    <td align="right"><strong>71</strong></td>
   </tr>
   <tr>
     <td width="44" align="center"><a href="https://github.com/OWASP"><img src="https://github.com/OWASP.png?size=96" width="32" height="32" loading="lazy" alt="OWASP · Agent Security Regression Harness logo"></a></td>
@@ -138,6 +138,16 @@ I build security tooling and contribute upstream to open-source Python and TypeS
     <td><a href="https://github.com/sherlock-project/sherlock"><strong>Sherlock</strong></a><br><sub>sherlock-project/sherlock</sub></td>
     <td align="right"><strong>1</strong></td>
   </tr>
+  <tr>
+    <td width="44" align="center"><a href="https://github.com/martian56"><img src="https://github.com/martian56.png?size=96" width="32" height="32" loading="lazy" alt="redcell logo"></a></td>
+    <td><a href="https://github.com/martian56/redcell"><strong>redcell</strong></a><br><sub>martian56/redcell</sub></td>
+    <td align="right"><strong>1</strong></td>
+  </tr>
+  <tr>
+    <td width="44" align="center"><a href="https://github.com/caddyserver"><img src="https://github.com/caddyserver.png?size=96" width="32" height="32" loading="lazy" alt="Caddy logo"></a></td>
+    <td><a href="https://github.com/caddyserver/caddy"><strong>Caddy</strong></a><br><sub>caddyserver/caddy</sub></td>
+    <td align="right"><strong>1</strong></td>
+  </tr>
 </table>
 
 <p align="center">
@@ -194,8 +204,8 @@ I build security tooling and contribute upstream to open-source Python and TypeS
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=112" width="56" height="56" loading="lazy" alt="Maigret logo"></a></td>
-    <td><strong>Maigret</strong> · 50 merged PRs<br>
-      <a href="https://github.com/soxoj/maigret/pull/4022"><code>#4022</code></a> · <a href="https://github.com/soxoj/maigret/pull/4021"><code>#4021</code></a> · <a href="https://github.com/soxoj/maigret/pull/4020"><code>#4020</code></a> · <a href="https://github.com/soxoj/maigret/pull/4019"><code>#4019</code></a> · <a href="https://github.com/soxoj/maigret/pull/3987"><code>#3987</code></a> · <a href="https://github.com/soxoj/maigret/pull/3986"><code>#3986</code></a> · <a href="https://github.com/soxoj/maigret/pull/3995"><code>#3995</code></a> · <a href="https://github.com/soxoj/maigret/pull/3988"><code>#3988</code></a> · <a href="https://github.com/soxoj/maigret/pull/3900"><code>#3900</code></a> · <a href="https://github.com/soxoj/maigret/pull/3966"><code>#3966</code></a> · <a href="https://github.com/soxoj/maigret/pull/3968"><code>#3968</code></a> · <a href="https://github.com/soxoj/maigret/pull/3939"><code>#3939</code></a> · <a href="https://github.com/soxoj/maigret/pull/3937"><code>#3937</code></a> · <a href="https://github.com/soxoj/maigret/pull/3938"><code>#3938</code></a> · <a href="https://github.com/soxoj/maigret/pull/3940"><code>#3940</code></a> · <a href="https://github.com/soxoj/maigret/pull/3918"><code>#3918</code></a> · <a href="https://github.com/soxoj/maigret/pull/3925"><code>#3925</code></a> · <a href="https://github.com/soxoj/maigret/pull/3588"><code>#3588</code></a> · <a href="https://github.com/soxoj/maigret/pull/3898"><code>#3898</code></a> · <a href="https://github.com/soxoj/maigret/pull/3829"><code>#3829</code></a> · <a href="https://github.com/soxoj/maigret/pull/3818"><code>#3818</code></a> · <a href="https://github.com/soxoj/maigret/pull/3817"><code>#3817</code></a> · <a href="https://github.com/soxoj/maigret/pull/3808"><code>#3808</code></a> · <a href="https://github.com/soxoj/maigret/pull/3807"><code>#3807</code></a> · <a href="https://github.com/soxoj/maigret/pull/3803"><code>#3803</code></a> · <a href="https://github.com/soxoj/maigret/pull/3805"><code>#3805</code></a> · <a href="https://github.com/soxoj/maigret/pull/3804"><code>#3804</code></a> · <a href="https://github.com/soxoj/maigret/pull/3589"><code>#3589</code></a> · <a href="https://github.com/soxoj/maigret/pull/3591"><code>#3591</code></a> · <a href="https://github.com/soxoj/maigret/pull/3679"><code>#3679</code></a> · <a href="https://github.com/soxoj/maigret/pull/3678"><code>#3678</code></a> · <a href="https://github.com/soxoj/maigret/pull/3657"><code>#3657</code></a> · <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> · <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> · <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> · <a href="https://github.com/soxoj/maigret/pull/3100"><code>#3100</code></a> · <a href="https://github.com/soxoj/maigret/pull/3121"><code>#3121</code></a> · <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> · <a href="https://github.com/soxoj/maigret/pull/3024"><code>#3024</code></a> · <a href="https://github.com/soxoj/maigret/pull/2930"><code>#2930</code></a> · Explained a malformed <code>--db</code> instead of falling back silently, moved 8 forum urlMain values and 8 more enabled site profile URLs from http to https, fixed the Esate check and disabled three broken sites, moved 25 enabled site profile URLs from http to https, added a shared Mastodon lookup engine, fixed or disabled false-positive site checks (Xing, Pychess, Southklad, and more), added the manifest modern XMind readers need, and improved status-code detection in site submission. Later fixes name unknown <code>--site</code>/<code>--tags</code> values and suggest close matches, and anchor the Pedsovet, Radiokot, and OpenNet checks on stable page evidence. The VC.ru, DTF, Medikforum, and Pogovorim checks now read profile or blog pages instead of retired search endpoints. The Velog check now uses the public GraphQL user lookup instead of the profile status, which answered HTTP 200 for any username (fixes <a href="https://github.com/soxoj/maigret/issues/3826">#3826</a>). The xgm.guru check now anchors on the page title and reads a 403 as not found, and a <code>--proxy</code> value with no scheme or host is rejected before anything runs, with credentials kept out of the error. A malformed <code>--tor-proxy</code> or <code>--i2p-proxy</code> is now rejected at startup, and a <code>--web</code> port outside 1-65535 is rejected instead of crashing or binding another port. The Likee check now uses the public profile detail endpoint instead of the profile page, Markdown in the summary of the Markdown report is escaped, an invalid timeout from a settings file is rejected the way <code>--timeout</code> is rejected, and the BeReal check also matches the preview-card <code>og:image</code> on profile pages. The wer-weiss-was.de check now uses the HTML profile page instead of the Discourse JSON probe, and an <code>--input-file</code> that is not UTF-8 is reported instead of crashing. SeoClerks, a dead duplicate of seoclerk.com, is removed. The fanvue.com check now requires the profile page marker instead of the status code, and the YandexReviews check matches the embedded <code>publicId</code> instead of a stale <code>og:title</code> marker. An unusable <code>proxy_url</code> or <code>cookie_jar_file</code> in a settings file is now rejected, and a username that is not valid UTF-8 is rejected instead of reporting no accounts. Site main URLs are now matched in <code>--site</code> and web site filters, and extracted links in <code>--enrich</code> URL mutations are now normalized. The Minecraftlist check now uses the updated sighting markers for redesigned player pages, and the Naturalnews check matches the author posts container instead of stale heading text.<br>
+    <td><strong>Maigret</strong> · 71 merged PRs<br>
+      <a href="https://github.com/soxoj/maigret/pull/4087"><code>#4087</code></a> · <a href="https://github.com/soxoj/maigret/pull/4086"><code>#4086</code></a> · <a href="https://github.com/soxoj/maigret/pull/4085"><code>#4085</code></a> · <a href="https://github.com/soxoj/maigret/pull/4084"><code>#4084</code></a> · <a href="https://github.com/soxoj/maigret/pull/4083"><code>#4083</code></a> · <a href="https://github.com/soxoj/maigret/pull/4082"><code>#4082</code></a> · <a href="https://github.com/soxoj/maigret/pull/4081"><code>#4081</code></a> · <a href="https://github.com/soxoj/maigret/pull/4080"><code>#4080</code></a> · <a href="https://github.com/soxoj/maigret/pull/4078"><code>#4078</code></a> · <a href="https://github.com/soxoj/maigret/pull/4077"><code>#4077</code></a> · <a href="https://github.com/soxoj/maigret/pull/4076"><code>#4076</code></a> · <a href="https://github.com/soxoj/maigret/pull/4069"><code>#4069</code></a> · <a href="https://github.com/soxoj/maigret/pull/4068"><code>#4068</code></a> · <a href="https://github.com/soxoj/maigret/pull/4062"><code>#4062</code></a> · <a href="https://github.com/soxoj/maigret/pull/4061"><code>#4061</code></a> · <a href="https://github.com/soxoj/maigret/pull/4053"><code>#4053</code></a> · <a href="https://github.com/soxoj/maigret/pull/3965"><code>#3965</code></a> · <a href="https://github.com/soxoj/maigret/pull/4052"><code>#4052</code></a> · <a href="https://github.com/soxoj/maigret/pull/4060"><code>#4060</code></a> · <a href="https://github.com/soxoj/maigret/pull/4066"><code>#4066</code></a> · <a href="https://github.com/soxoj/maigret/pull/4059"><code>#4059</code></a> · <a href="https://github.com/soxoj/maigret/pull/4022"><code>#4022</code></a> · <a href="https://github.com/soxoj/maigret/pull/4021"><code>#4021</code></a> · <a href="https://github.com/soxoj/maigret/pull/4020"><code>#4020</code></a> · <a href="https://github.com/soxoj/maigret/pull/4019"><code>#4019</code></a> · <a href="https://github.com/soxoj/maigret/pull/3987"><code>#3987</code></a> · <a href="https://github.com/soxoj/maigret/pull/3986"><code>#3986</code></a> · <a href="https://github.com/soxoj/maigret/pull/3995"><code>#3995</code></a> · <a href="https://github.com/soxoj/maigret/pull/3988"><code>#3988</code></a> · <a href="https://github.com/soxoj/maigret/pull/3900"><code>#3900</code></a> · <a href="https://github.com/soxoj/maigret/pull/3966"><code>#3966</code></a> · <a href="https://github.com/soxoj/maigret/pull/3968"><code>#3968</code></a> · <a href="https://github.com/soxoj/maigret/pull/3939"><code>#3939</code></a> · <a href="https://github.com/soxoj/maigret/pull/3937"><code>#3937</code></a> · <a href="https://github.com/soxoj/maigret/pull/3938"><code>#3938</code></a> · <a href="https://github.com/soxoj/maigret/pull/3940"><code>#3940</code></a> · <a href="https://github.com/soxoj/maigret/pull/3918"><code>#3918</code></a> · <a href="https://github.com/soxoj/maigret/pull/3925"><code>#3925</code></a> · <a href="https://github.com/soxoj/maigret/pull/3588"><code>#3588</code></a> · <a href="https://github.com/soxoj/maigret/pull/3898"><code>#3898</code></a> · <a href="https://github.com/soxoj/maigret/pull/3829"><code>#3829</code></a> · <a href="https://github.com/soxoj/maigret/pull/3818"><code>#3818</code></a> · <a href="https://github.com/soxoj/maigret/pull/3817"><code>#3817</code></a> · <a href="https://github.com/soxoj/maigret/pull/3808"><code>#3808</code></a> · <a href="https://github.com/soxoj/maigret/pull/3807"><code>#3807</code></a> · <a href="https://github.com/soxoj/maigret/pull/3803"><code>#3803</code></a> · <a href="https://github.com/soxoj/maigret/pull/3805"><code>#3805</code></a> · <a href="https://github.com/soxoj/maigret/pull/3804"><code>#3804</code></a> · <a href="https://github.com/soxoj/maigret/pull/3589"><code>#3589</code></a> · <a href="https://github.com/soxoj/maigret/pull/3591"><code>#3591</code></a> · <a href="https://github.com/soxoj/maigret/pull/3679"><code>#3679</code></a> · <a href="https://github.com/soxoj/maigret/pull/3678"><code>#3678</code></a> · <a href="https://github.com/soxoj/maigret/pull/3657"><code>#3657</code></a> · <a href="https://github.com/soxoj/maigret/pull/3590"><code>#3590</code></a> · <a href="https://github.com/soxoj/maigret/pull/3304"><code>#3304</code></a> · <a href="https://github.com/soxoj/maigret/pull/3175"><code>#3175</code></a> · <a href="https://github.com/soxoj/maigret/pull/3100"><code>#3100</code></a> · <a href="https://github.com/soxoj/maigret/pull/3121"><code>#3121</code></a> · <a href="https://github.com/soxoj/maigret/pull/3135"><code>#3135</code></a> · <a href="https://github.com/soxoj/maigret/pull/3024"><code>#3024</code></a> · <a href="https://github.com/soxoj/maigret/pull/2930"><code>#2930</code></a> · Explained a malformed <code>--db</code> instead of falling back silently, moved 8 forum urlMain values and 8 more enabled site profile URLs from http to https, fixed the Esate check and disabled three broken sites, moved 25 enabled site profile URLs from http to https, added a shared Mastodon lookup engine, fixed or disabled false-positive site checks (Xing, Pychess, Southklad, and more), added the manifest modern XMind readers need, and improved status-code detection in site submission. Later fixes name unknown <code>--site</code>/<code>--tags</code> values and suggest close matches, and anchor the Pedsovet, Radiokot, and OpenNet checks on stable page evidence. The VC.ru, DTF, Medikforum, and Pogovorim checks now read profile or blog pages instead of retired search endpoints. The Velog check now uses the public GraphQL user lookup instead of the profile status, which answered HTTP 200 for any username (fixes <a href="https://github.com/soxoj/maigret/issues/3826">#3826</a>). The xgm.guru check now anchors on the page title and reads a 403 as not found, and a <code>--proxy</code> value with no scheme or host is rejected before anything runs, with credentials kept out of the error. A malformed <code>--tor-proxy</code> or <code>--i2p-proxy</code> is now rejected at startup, and a <code>--web</code> port outside 1-65535 is rejected instead of crashing or binding another port. The Likee check now uses the public profile detail endpoint instead of the profile page, Markdown in the summary of the Markdown report is escaped, an invalid timeout from a settings file is rejected the way <code>--timeout</code> is rejected, and the BeReal check also matches the preview-card <code>og:image</code> on profile pages. The wer-weiss-was.de check now uses the HTML profile page instead of the Discourse JSON probe, and an <code>--input-file</code> that is not UTF-8 is reported instead of crashing. SeoClerks, a dead duplicate of seoclerk.com, is removed. The fanvue.com check now requires the profile page marker instead of the status code, and the YandexReviews check matches the embedded <code>publicId</code> instead of a stale <code>og:title</code> marker. An unusable <code>proxy_url</code> or <code>cookie_jar_file</code> in a settings file is now rejected, and a username that is not valid UTF-8 is rejected instead of reporting no accounts. Site main URLs are now matched in <code>--site</code> and web site filters, and extracted links in <code>--enrich</code> URL mutations are now normalized. The Minecraftlist check now uses the updated sighting markers for redesigned player pages, and the Naturalnews check matches the author posts container instead of stale heading text. The <code>--self-check</code> runs now honor <code>--timeout</code>, integer CLI options loaded from <code>settings.json</code> are validated, and <code>--dns-resolver</code> and <code>--cookies-jar-file</code> are forwarded to <code>--web</code>. <code>--parse</code> now searches the username from the profile URL. The dip-x.store check matches the seller followers counter instead of the word followers, and the eastsiberian.ru/forum check sends the Beget hosting cookie so profile pages are checked. The Zmarsa.com check updates the profile URL and markers for redesigned user pages, and the exploretalent.com check matches the Next.js RSC talentnum and 404 markers. The Appian, emoji.gg, Eporner, and PornhubPornstars checks match the canonical profile URL marker. The Nederlanders.fr, www.nodeloc.com, and rgbstock.com checks update profile and 404 title markers after redesigns, and the skipass.com check updates profile and homepage title markers after redesign. The Twitcasting check matches user navigation and homepage canonical markers. The goldlegend.com and worship.com.ng checks match Open Graph profile and 404 title markers, the prog-top.net check replaces a colliding absence marker with canonical and 404 markers, and the maimai.shiftpsh.com check matches Open Graph profile description markers.<br>
       <sub>Python · OSINT · HTTP evidence · report compatibility</sub>
     </td>
   </tr>
@@ -297,15 +307,15 @@ I build security tooling and contribute upstream to open-source Python and TypeS
 <img src="./assets/win-allprs.svg" width="100%" alt="All merged PRs window">
 
 <details>
-<summary><strong>111 merged PRs across 21 upstream repositories · full list</strong></summary>
+<summary><strong>134 merged PRs across 23 upstream repositories · full list</strong></summary>
 <br>
 
-As of December 31, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
+As of January 1, 2027. <a href="https://github.com/pulls?q=is%3Apr+author%3Ajuliosuas+is%3Amerged+-user%3Ajuliosuas">See the current list on GitHub.</a>
 
 <table>
   <tr><th align="left">Upstream</th><th align="left">Merged contributions</th></tr>
   <tr>
-    <td><a href="https://github.com/soxoj/maigret"><strong>soxoj/maigret</strong></a><br><sub>50 merged</sub></td>
+    <td><a href="https://github.com/soxoj/maigret"><strong>soxoj/maigret</strong></a><br><sub>71 merged</sub></td>
     <td><a href="https://github.com/soxoj/maigret/pull/2318"><code>#2318</code></a> feat: add cybersecurity platforms + re-enable Root-Me<br>
       <a href="https://github.com/soxoj/maigret/pull/2442"><code>#2442</code></a> fix(data): update InterPals absence string to match current site response<br>
       <a href="https://github.com/soxoj/maigret/pull/2558"><code>#2558</code></a> test: loosen executor timing upper bounds for slower CI<br>
@@ -355,7 +365,28 @@ As of December 31, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
       <a href="https://github.com/soxoj/maigret/pull/4019"><code>#4019</code></a> Match site main URLs in --site and web site filters<br>
       <a href="https://github.com/soxoj/maigret/pull/4020"><code>#4020</code></a> Normalize extracted links in --enrich URL mutations<br>
       <a href="https://github.com/soxoj/maigret/pull/4021"><code>#4021</code></a> Minecraftlist: update sighting markers for redesigned player pages<br>
-      <a href="https://github.com/soxoj/maigret/pull/4022"><code>#4022</code></a> Naturalnews: match author posts container instead of stale heading text</td>
+      <a href="https://github.com/soxoj/maigret/pull/4022"><code>#4022</code></a> Naturalnews: match author posts container instead of stale heading text<br>
+      <a href="https://github.com/soxoj/maigret/pull/4059"><code>#4059</code></a> Honor --timeout during --self-check runs<br>
+      <a href="https://github.com/soxoj/maigret/pull/4066"><code>#4066</code></a> Validate integer CLI options loaded from settings.json<br>
+      <a href="https://github.com/soxoj/maigret/pull/4060"><code>#4060</code></a> Forward --dns-resolver and --cookies-jar-file to --web<br>
+      <a href="https://github.com/soxoj/maigret/pull/4052"><code>#4052</code></a> dip-x.store: match the seller followers counter instead of the word "followers"<br>
+      <a href="https://github.com/soxoj/maigret/pull/3965"><code>#3965</code></a> Search the username from the profile URL passed to --parse<br>
+      <a href="https://github.com/soxoj/maigret/pull/4053"><code>#4053</code></a> eastsiberian.ru/forum: send the Beget hosting cookie so profile pages are checked<br>
+      <a href="https://github.com/soxoj/maigret/pull/4061"><code>#4061</code></a> Zmarsa.com: update profile URL and markers for redesigned user pages<br>
+      <a href="https://github.com/soxoj/maigret/pull/4062"><code>#4062</code></a> exploretalent.com: match Next.js RSC talentnum and 404 markers<br>
+      <a href="https://github.com/soxoj/maigret/pull/4068"><code>#4068</code></a> Appian: match canonical member profile URL marker<br>
+      <a href="https://github.com/soxoj/maigret/pull/4069"><code>#4069</code></a> Nederlanders.fr: update profile and 404 title markers after redesign<br>
+      <a href="https://github.com/soxoj/maigret/pull/4076"><code>#4076</code></a> emoji.gg: match canonical user profile URL marker<br>
+      <a href="https://github.com/soxoj/maigret/pull/4077"><code>#4077</code></a> www.nodeloc.com: update profile canonical and 404 title markers<br>
+      <a href="https://github.com/soxoj/maigret/pull/4078"><code>#4078</code></a> Eporner: match canonical profile URL marker<br>
+      <a href="https://github.com/soxoj/maigret/pull/4080"><code>#4080</code></a> Twitcasting: match user navigation and homepage canonical markers<br>
+      <a href="https://github.com/soxoj/maigret/pull/4081"><code>#4081</code></a> PornhubPornstars: match canonical pornstar profile URL marker<br>
+      <a href="https://github.com/soxoj/maigret/pull/4082"><code>#4082</code></a> goldlegend.com: match Open Graph profile and 404 title markers<br>
+      <a href="https://github.com/soxoj/maigret/pull/4083"><code>#4083</code></a> prog-top.net: replace colliding absence marker with canonical and 404 markers<br>
+      <a href="https://github.com/soxoj/maigret/pull/4084"><code>#4084</code></a> maimai.shiftpsh.com: match Open Graph profile description markers<br>
+      <a href="https://github.com/soxoj/maigret/pull/4085"><code>#4085</code></a> rgbstock.com: update profile and 404 title markers after redesign<br>
+      <a href="https://github.com/soxoj/maigret/pull/4086"><code>#4086</code></a> worship.com.ng: match Open Graph profile and 404 title markers<br>
+      <a href="https://github.com/soxoj/maigret/pull/4087"><code>#4087</code></a> skipass.com: update profile and homepage title markers after redesign</td>
   </tr>
   <tr>
     <td><a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills"><strong>mukul975/Anthropic-Cybersecurity-Skills</strong></a><br><sub>8 merged</sub></td>
@@ -459,6 +490,14 @@ As of December 31, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
     <td><a href="https://github.com/sherlock-project/sherlock"><strong>sherlock-project/sherlock</strong></a><br><sub>1 merged</sub></td>
     <td><a href="https://github.com/sherlock-project/sherlock/pull/3090"><code>#3090</code></a> ci: skip modified target validation when no targets changed</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/martian56/redcell"><strong>martian56/redcell</strong></a><br><sub>1 merged</sub></td>
+    <td><a href="https://github.com/martian56/redcell/pull/1338"><code>#1338</code></a> fix(reporting): bundle DejaVu TrueType fonts for Unicode PDF reports</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/caddyserver/caddy"><strong>caddyserver/caddy</strong></a><br><sub>1 merged</sub></td>
+    <td><a href="https://github.com/caddyserver/caddy/pull/8577"><code>#8577</code></a> caddytls: log errors of STEK rotation with the module's logger</td>
+  </tr>
 </table>
 </details>
 
@@ -470,7 +509,7 @@ As of December 31, 2026. <a href="https://github.com/pulls?q=is%3Apr+author%3Aju
 <summary><strong>Open PRs</strong></summary>
 <br>
 
-Selected from 51 open upstream PRs as of December 31, 2026.
+Selected from 43 open upstream PRs as of January 1, 2027.
 
 | Project | Proposed change | Status |
 | --- | --- | --- |
